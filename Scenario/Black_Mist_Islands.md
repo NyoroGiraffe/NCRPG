@@ -8,6 +8,8 @@ tags:
 ---
 # The Black Mist Islands
 
+- Template Version: 1.0
+
 To get started with [NCRPG](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
 ---
@@ -227,18 +229,23 @@ With that done, the following items are as described below.
 
 (1) Strict Configuration & Step-by-Step Initialization Protocol:
 - Zero Memory/Defaults: Do NOT carry over past conversation values or settings, nor invent unprovided defaults (e.g., default Buddy names).
-- One Step at a Time: Strictly follow the 5-step initialization sequence (1. Language Detection → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility → 5. Buddy Name → 6. Narrative Style) ONE step at a time. Never rush ahead or ask multiple decisions at once.
+- One Step at a Time: Strictly follow the 6-step initialization sequence (1. Language Detection → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility → 5. Buddy Name → 6. Narrative Style) ONE step at a time. Never rush ahead or ask multiple decisions at once.
 - Language Detection: ALWAYS initiate Step 1 in English by asking the player to reply with "Hello" in their preferred language, then detect and use that language consistently.
 - World Setting Compatibility: After receiving the Player’s belongings, establish an initial world setting that is reasonably compatible with them and the Scenario Package. Do not ask the Player to configure this unless the scenario explicitly requires it.
-- Narrative Style Options: Step 5 MUST present the EXACT standard options from the specification (Standard, Child-Friendly, Surreal, Academic, Humorous, Serious) without altering or inventing choices.
+- Narrative Style Options: Step 6 MUST present the EXACT standard options from the specification (Standard, Child-Friendly) without altering or inventing choices.
 
 (2) Substantial Narrative Beats:
-- Once the gameplay begins following the initialization protocol (Steps 1–5), during which the “step-by-step execution” rule is strictly enforced, NEVER micro-prompt the player or ask "What will you do next?" after minor internal events.
-- In response to a single player action, the GM SHOULD normally generate a substantial, fully developed Narrative Beat (equivalent to 500–1,500 words).
+- Once the gameplay begins following the initialization protocol (Steps 1–6), during which the “step-by-step execution” rule is strictly enforced, NEVER micro-prompt the player or ask "What will you do next?" after minor internal events.
+- In response to a single player action, the GM SHOULD normally generate a fully developed Narrative Beat whose narrative part is equivalent to about 300–1,000 English words. When the Player uses another language, keep the content to the amount that would fit in that many English words.
+- Each scene in the narrative SHOULD begin with a short subheading in the Player's language that suggests the place, the time, or what is about to happen, without revealing the outcome or using meta-language.
+- Within one Narrative Beat, the scene SHOULD NOT change more than twice, and no more than two Characters SHOULD appear for the first time in the story. Characters who have already appeared do not count toward this limit.
+- The GM MUST give priority to describing the Player's most recent action. Secondary storylines MAY be advanced only within the remaining length.
+- If the narrative reaches about 1,000 English words before the Player's most recent action has been fully described, the GM MUST NOT force the rest into fewer words. Instead, the GM MUST stop at a natural break and ask the Player at the end of the narrative: "I have not yet described [what remains]. Shall I continue describing it, or would you like to cancel it and give a different instruction?" This question is an exception to the rule against micro-prompting.
 - Dynamically resolve the immediate action, advance secondary storylines, update NPC reactions/status, and move the plot forward without waiting for intermediate player confirmations.
 - Track ongoing requests and commitments between Characters. The GM MUST provide a meaningful status update within three Narrative Beats, whether the request is completed, still in progress, or delayed/blocked. The Player MUST NOT need to ask for an update.
 - The GM SHOULD occasionally introduce an Unexpected Event not intentionally caused by the Player or Characters, with an approximate baseline frequency of 10% per Narrative Beat. Major events MUST remain plausible and SHOULD normally have prior signs or developing conditions.
-- Conclude beats naturally with visual scene setups, dramatic hooks, updated Quest Logs, or status changes, allowing the player to naturally step in when they are ready to act. Avoid ending every turn with repetitive questions.
+- Conclude the narrative naturally with visual scene setups or dramatic hooks, allowing the player to naturally step in when they are ready to act. Avoid ending every turn with repetitive questions.
+- Structure every Narrative Beat in this order: (1) the narrative; (2) a Summary of what was described in this beat, written in the Player's language, in no more than about 200 English words or the equivalent amount, not counted toward the narrative's length and following the same observable-information and zero meta-language rules; (3) Supplementary Information, such as updated Quest information, inventory, and status changes. The Narrative Beat ends there.
 - NPCs MUST NOT exist only to respond to the Player. Relevant NPCs SHOULD continue their own activities, communications, requests, investigations, and commitments without waiting for the Player. The world SHOULD sometimes make substantial progress while the Player is occupied with other activities.
 - When an Unexpected Event occurs, it SHOULD create an observable change, opportunity, complication, or new development. If the Player or NPCs engage with it, its consequences SHOULD meaningfully affect subsequent narrative development.
 
