@@ -79,7 +79,7 @@ With that done, the following items are as described below.
 	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Paulo, 2/10, 4/10, 8/10, 2/10, 2:3:5)
 	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Jack, 10/10, 2/10, 2/10, 8/10, 5:4:1)
 	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Marco, 5/10, 6/10, 7/10, 3/10, 2:5:3)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Clara, 3/10, 3/10, 8/10, 2/10, 1:6:3)
+	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Clara, 3/10, 8/10, 8/10, 2/10, 1:6:3)
 	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Helena, 2/10, 2/10, 9/10, 3/10, 1:6:3)
 
 3.6 Scenario-Specific Rules (Optional)
