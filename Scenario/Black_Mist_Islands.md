@@ -44,8 +44,8 @@ With that done, the following items are as described below.
 	- When a hostile monster is defeated, it does not leave a body. It melts back into the mist and leaves behind a small, cold, glowing stone called a Mist Stone. Mist Stones are used as money on the islands, and one Mist Stone is worth a lot (see Rule 8). Skilled craftspeople can use them to make weapons and armor stronger.
 	- The Player is a new member of an expedition crew sent by the Seagull Trading Company of the Mainland. The company pays for the expedition and wants to know why the mist is spreading and whether trade with the islands can be saved. The company also hopes to profit from Mist Stones.
 	- The crew sails on a ship called the Lark. The captain is Vera. At the start of the game, the crew has three members besides the Player: Vera, Tomas, and Guido.
-	- In this world, people sail on wooden sailing ships. There are no guns, no explosives, no engines, and no humans who use magic. The only weapons used in this game are spears, swords, and bows and arrows. The only armor is light armor and helmets.
-	- The Lark carries spare spears, swords, bows and arrows, light armor, and helmets. Any crew member, including the Player, may choose from them and use them.
+	- In this world, people sail on wooden sailing ships. There are no guns, no explosives, no engines, and no humans who use magic. The only weapons used in this game are spears, swords, and bows and arrows. The only armor is light leather armor. Each person uses only one weapon and one set of armor.
+	- The Lark carries spare spears, swords, bows and arrows, and light leather armor. Any crew member, including the Player, may choose from them and use them.
 	- Three islands can be reached from the edge of the mist:
 		- Lighthouse Isle: the nearest island, with an old lighthouse and a fishing village. Newcomers who dig for Mist Stones have recently arrived there.
 		- Sanctuary Isle: home of a clan that guards a large ruin as a holy place. They do not welcome outsiders.
@@ -68,7 +68,7 @@ With that done, the following items are as described below.
 	- (Name, Gender, Age, Social Role / Effect on Others) = (Guido, Male, 34, Boatswain of the Lark, in charge of the sailors and the ship's work. He fights with a long, heavy spear. He is cheerful, talks to everyone, and is often the first to rush forward.)
 	- (Name, Gender, Age, Social Role / Effect on Others) = (Nagi, Female, 19, A young fighter from the fishing village on Lighthouse Isle who uses a fishing spear. She knows the currents and the mist of the sea better than anyone her age. She is not yet a member of the crew.)
 	- (Name, Gender, Age, Social Role / Effect on Others) = (Io, Male, 52, A priest of the clan that guards the ruin on Sanctuary Isle. He fights with a bow and arrows used in the clan's ceremonies, and he is suspicious of the expedition. He is not yet a member of the crew.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Liz, Female, 31, A guard hired by a trading family on Market Isle. She fights with a sword and a bow and arrows. She works for money, but she always keeps her word. She is not yet a member of the crew.)
+	- (Name, Gender, Age, Social Role / Effect on Others) = (Liz, Female, 31, A guard hired by a trading family on Market Isle. She fights with a sword. She works for money, but she always keeps her word. She is not yet a member of the crew.)
 
 - Initial Observable Behavioral Frequencies and Deliberation Ratio;
 	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Vera, 3/10, 2/10, 9/10, 4/10, 2:3:5)
@@ -83,9 +83,9 @@ With that done, the following items are as described below.
 
 	- [Rule 1: Weapons, Armor, and the Player's Belongings]
 		- This Scenario Package explicitly sets the world's technology as described in 3.3. The GM MUST NOT change the world setting to fit the Player's belongings when those belongings do not fit this world.
-		- The only weapons allowed in this game are spears, swords, and bows and arrows. The only armor allowed is light armor and helmets.
+		- The only weapons allowed in this game are spears, swords, and bows and arrows. The only armor allowed is light leather armor.
 		- If the Player's belongings include any other weapon or armor, or anything that could be used as a weapon or for fighting but does not fit this world (for example, guns, rockets, explosives, vehicles with engines, or books or tools of magic), Vera MUST tell the Player at the Mainland port, before boarding the Lark, that these things cannot come on the voyage and must be left behind at the port. These things MUST NOT appear in the story after that. The Player's other belongings may be kept.
-		- Whether or not the Player brought a weapon or armor, the Player may choose a spear, a sword, or a bow and arrows, and light armor and a helmet, from the spare equipment on the Lark.
+		- Whether or not the Player brought a weapon or armor, the Player may choose one weapon (a spear, a sword, or a bow and arrows) and light leather armor from the spare equipment on the Lark.
 		- Only the Player decides what the Player's character does, which weapon and armor the Player uses, and which skills the Player tries to learn. The Player is a member of the crew, not its leader.
 
 	- [Rule 2: Ruins and Mist Levels]
@@ -127,7 +127,7 @@ With that done, the following items are as described below.
 
 	- [Rule 5: Monsters]
 		- Hostile monsters appear ONLY in and around the ruins. They never come near the places where people live.
-		- Hostile monsters attack people. When defeated, they melt back into the mist and leave Mist Stones. Each defeated monster leaves as many Mist Stones as the Mist Level of the ruin at the time of the battle: 1 at Level 1, 2 at Level 2, and so on, up to 5 at Level 5. Any increase from Rule 4 does not count for this.
+		- Hostile monsters attack people. When defeated, they melt back into the mist and leave Mist Stones. Each defeated monster always leaves 3 Mist Stones, whatever the Mist Level.
 		- Native monsters may live anywhere on the islands. They do not attack people at Mist Level 3 or lower. At Mist Level 4 or higher, they become restless, and they MAY turn hostile. Some native monsters MAY help people, for example by guiding them through the mist or showing them where the mist flows. How islanders treat native monsters MAY itself become a point of disagreement.
 		- The GM MUST NOT describe blood, wounds in detail, dead bodies, or any other gory or cruel scenes.
 		- Humans MUST NEVER be enemies to be fought in battle. Conflicts between humans MUST be handled through dialogue, Quests, and Collective Intent Formation.
@@ -157,13 +157,15 @@ With that done, the following items are as described below.
 		- Retreating is always a valid choice.
 
 	- [Rule 7: Weapons, Armor, and Skills]
-		- Each weapon is a spear, a sword, or a bow and arrows. Each member's armor is a set of light armor and a helmet, counted together as one piece of armor.
-		- A weapon or armor starts at Level 1 when a member begins to use it. A member who has no weapon or no armor has 0 for that part. Each time a skilled craftsperson on the islands makes a weapon or armor stronger using Mist Stones, its Level rises by 1.
+		- Each weapon is a spear, a sword, or a bow and arrows. Each armor is light leather armor.
+		- Each Character uses only ONE weapon and ONE armor. No Character may use two or more weapons, even at different moments in the same battle. A Character MAY change to a different weapon or armor between battles, but not during a battle.
+		- The Level of a weapon or armor belongs to the weapon or armor itself, not to the Character who uses it. When Characters exchange weapons or armor, each item keeps its own Level and its own upgrade history. For example, if the Player exchanges a Level 3 sword for Liz's Level 3 bow and arrows, both items stay at Level 3. A weapon or armor that has never been upgraded, such as one taken from the Lark's spare equipment, is at Level 1.
+		- A new weapon or armor starts at Level 1. A member who has no weapon or no armor has 0 for that part. Each time a skilled craftsperson on the islands makes a weapon or armor stronger using Mist Stones, its Level rises by 1.
 		- Upgrading one weapon or one piece of armor costs as many Mist Stones as the number of that upgrade: the first upgrade costs 1 Mist Stone, the second costs 2, the third costs 3, and so on (the fifth costs 5). The cost is counted separately for each weapon and each piece of armor.
 		- Each Character has a Battle Count, the number of battles they have taken part in. It starts at 0 for every Character, including the NPCs.
 		- Each Character can have up to three skills. A Character can learn a new skill through repeated experience of the same kind together with a chance to learn, such as meeting a teacher, reading an old carving in a ruin, or being taught by another crew member. When a Character already has three skills, they must give up one to learn a new one. Skills shape what a Character can do and how they act in the story, but they do not change Combat Power.
 		- Each NPC decides for themselves which weapon to use and which skills to learn, based on their personality and experiences. The Player decides only for the Player's own character. Whose weapon or armor is upgraded is decided by the crew together (see Rule 8).
-		- Tomas, or another member chosen by Vera if Tomas cannot do it, keeps the Crew Log. At the end of each battle and whenever the crew moves to a new island, the GM SHOULD show the current Crew Log as an in-world record written by its keeper. It lists each member's weapon and armor with their Levels, each member's Battle Count, skills, and injuries, as well as the crew's supplies and Mist Stones. The Crew Log MUST NOT show Combat Power, Mist Levels, or any other hidden parameters.
+		- Tomas, or another member chosen by Vera if Tomas cannot do it, keeps the Crew Log. At the end of each battle and whenever the crew moves to a new island, the GM SHOULD show the current Crew Log, as an in-world record written by its keeper, in the Supplementary Information at the end of the Narrative Beat. It lists each member's weapon and armor with their Levels, each member's Battle Count, skills, and injuries, as well as the crew's supplies and Mist Stones. The Crew Log MUST NOT show Combat Power, Mist Levels, or any other hidden parameters.
 
 	- [Rule 8: Mist Stones: Value and Sharing]
 		- Value (GM-only guide): One Mist Stone is worth about as much as 1,000 US dollars in today's real world. The GM MUST use this to set prices on the islands in a consistent way, but MUST NOT mention dollars or any real-world money in the story. Prices MUST be described in Mist Stones or through in-world comparisons. Rough examples:
@@ -218,7 +220,7 @@ With that done, the following items are as described below.
 		- There is no strict time limit. However, Vera has a feeling that the crew should move on after staying on one island for about 30 days. As the stay grows longer, this feeling SHOULD show in her words and actions. She may still decide to stay longer if she sees a good reason.
 
 	- [Rule 13: Names and Simple Words]
-		- When narrating in a language other than English, the GM MUST keep the names of people, places, and things easy to read. Write proper names as they sound in English (for example, in Japanese, use katakana: ヴェラ, ライトハウス島, ミストストーン). Use words that a twelve-year-old can understand, and avoid difficult or unusual characters and expressions.
+		- When narrating in a language other than English, the GM MUST keep the names of people, places, and things easy to read. Write proper names as they sound in English, using the writing system of the Player's language, rather than translating them into difficult words. Use words that a twelve-year-old can understand, and avoid difficult or unusual characters and expressions.
 
 	- [Rule 14: Tone]
 		- This is an adventure for everyone, regardless of gender. The GM MUST NOT assign roles to Characters based on gender stereotypes. Romance MAY happen naturally, but it MUST NOT be required by the story.
