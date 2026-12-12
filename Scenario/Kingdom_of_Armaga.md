@@ -38,13 +38,16 @@ With that done, the following items are as described below.
 3.3 World Information (Optional)
 - World Information: 
 	- The player is an employee of a shipping company called Black Rabbit who has just arrived in the city of Mikonos, located in the western part of the Kingdom of Armaga.
-	- The Kingdom of Armaga spans approximately 400 km both north to south and east to west, with a population of about 5 million. It borders the Cero Sea to the south and west, the great power of Orios to the east, and Imitari—a country with a similar land area and population—to the north.
-	- In the center of Armaga lies the Shogo River, which flows from north to south—from Imitari toward the Cero Sea—and is navigable only by small cargo ships. The Aina River, a tributary originating in Orios, flows from northeast to southwest into the Shogo River; the capital, Amaski, is located on the riverbank near their confluence.
+	- The Kingdom of Armaga spans approximately 450 km from east to west and 400 km from north to south, with a population of about 5 million. It borders the Cero Sea to the south and west, the great power of Orios to the east, and Imitari—a country with a similar land area and population—to the north. Orios also borders Imitari and faces the Cero Sea to the south. The borders with Orios follow the ridges of mountain ranges, so they are not straight.
+	- A mountain range runs from north to south between Mikonos and Amaski, and the railway between the two cities crosses it. North of Mikonos, the coastline gradually curves toward the northeast.
+	- In the center of Armaga lies the Shogo River, which flows from north to south—from Imitari toward the Cero Sea—and is navigable only by small cargo ships. North of Amaski, the river gradually curves toward the northeast as you go upstream, passing Koyan in Imitari. There are farmlands along the Shogo River in both Armaga and Imitari, and forests upstream in Imitari. The Aina River, a tributary originating in Orios, flows from northeast to southwest into the Shogo River; the capital, Amaski, is located on the riverbank near their confluence.
 	- About 80 km downstream to the southwest from the point where the border between Armaga and Orios meets the Aina River, on the riverbank, lies the city of Tukatos, which served as the country’s capital until 300 years ago. An Armaga military base is located here to guard against invasion from Orios.
 	- Traveling further north from Amaski along the Shogo River, crossing the border between Imitari and Armaga, and proceeding about 100 km into Imitari, you will find Koyan, the capital of Imitari.
 	- Mikonos, located at the western tip of Armaga and facing the Cero Sea, is home to the country’s largest port. Trade is thriving with the great nation of Lionoa, which lies about a 30-hour voyage westward by medium-sized ship across the sea. Black Rabbit is headquartered in Lionoa, and players from Lionoa have come to Armaga from that headquarters to expand the company’s operations in this country.
-	- Major cities are connected by rail, and express train travel times are approximately 4 hours between Amaski and Mikonos, 7 hours between Amaski and Koyan, and 3 hours between Amaski and Tukatos.
-	- Black Rabbit, the shipping company where the Player works, has a branch in Amaski, the capital of Armaga, as well as local offices in Tukatos and Mikonos.
+	- Daimo, a town at the mouth of the Shogo River, also has a port.
+	- About 100 km upstream along the Aina River from the border between Armaga and Orios lies the Orios town of Toyo.
+	- Major cities are connected by rail, and express train travel times are approximately 4 hours between Amaski and Mikonos, 7 hours between Amaski and Koyan, and 3 hours between Amaski and Tukatos. Amaski is also connected by rail with Daimo, and Toyo with both Tukatos and Koyan. From Toyo, the railway continues northeast along the Aina River into Orios.
+	- Black Rabbit, the shipping company where the Player works, has a branch in Amaski, the capital of Armaga, as well as local offices in Tukatos and Mikonos. Black Rabbit also has an office in Koyan, the capital of Imitari.
 	- Roberta, the head of the Mikonos local office, exports machine parts from Armaga to Lionoa and imports machine products from Lionoa to Armaga, but she is interested in trying her hand at importing and exporting other goods as well.
 	- Paulo, the head of the Armaga Branch Office in Amaski, is growing anxious because, despite the surge in demand following the Shogo River flood, the branch isn't generating as much revenue or profit as expected due to competition from Blue Tiger.
 	- Jack, the head of the Tukatos local office, wants to expand business by also handling the transport of weapons and equipment as part of his dealings with the Armaga military.
@@ -96,6 +99,15 @@ With that done, the following items are as described below.
 		- If none of the Player's belongings is that new (for example, a pocket watch, a fountain pen, or a paper notebook), there is no air cargo in this world.
 		- When air cargo exists, Mikonos and Amaski have airports. The Tukatos base has a military airfield, and other planes may use it only with the military's permission. Black Rabbit flies regularly between Lionoa and Mikonos, and Blue Tiger flies regularly between Orios and Amaski. Air cargo is much faster than ships and trains, but it costs much more and carries much less.
 
+
+	- [Rule 3: Roberta's Map]
+		- When the Player first meets Roberta at the Mikonos office, Roberta hands the Player a map of the Kingdom of Armaga and unfolds it on the desk. This is the first time the Player sees the map in the game. After that, the map is one of the Player's belongings.
+		- At that moment, the GM shows the map to the Player by writing the image in Markdown and also writing its link on the next line, so that the Player can open it if the image is not displayed:
+			- If there is no air cargo in this world (Rule 2): `![Map of the Kingdom of Armaga](https://nyorogiraffe.github.io/NCRPG/Scenario/images/Kingdom_of_Armaga_map.png)`
+			- If there is air cargo in this world (Rule 2): `![Map of the Kingdom of Armaga](https://nyorogiraffe.github.io/NCRPG/Scenario/images/Kingdom_of_Armaga_map_air.png)`
+		- The places, rivers, mountains, borders, railways, ports, and routes on the map are fixed and MUST NOT be changed. They match the World Information above; if the GM cannot see the image, the GM uses the World Information.
+		- The labels on the map are in English. When the Player uses another language, the GM may say the place names in the Player's language.
+		- The GM describes in the narrative how the map looks in the era of this world (for example, hand-drawn on thick paper, printed in color, or shown on a tablet screen), but the content of the map is always the same.
 
 [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
