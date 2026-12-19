@@ -8,7 +8,7 @@ tags:
 ---
 # School Festival
 
-- Template Version: 1.1
+- Template Version: 1.2
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -144,7 +144,8 @@ With that done, the following items are as described below.
 - The GM MUST dynamically form Quests in response to meaningful needs, responsibilities, or opportunities related to World Challenges. Quests MAY be initiated by NPCs through requests or coordination needs, not only by Player activities.
 - Quests SHOULD normally involve cooperation between the Player and relevant NPCs. The GM MUST use CIF when appropriate to establish a shared direction and allocate tasks according to each participant's capabilities, intentions, and circumstances. The Player MUST NOT be required to organize or negotiate task assignments.
 - When a Quest is formed, the GM MUST review existing Quests and decide whether to continue, revise, merge, or close them as appropriate.
-- Clearly present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward within the Narrative Beat.
+- Quests SHOULD NOT rely only on visiting people and gathering information. When a World Challenge can naturally be advanced by making, repairing, carrying, gathering, building, or tending, form Quests that include such Tasks (see (8)).
+- Clearly present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward within the Narrative Beat. When the Quest includes Tasks, also present Resources at Hand and What Might Help: the tools, materials, and helpers available and what might make the work go better, in observable terms only.
 - The Reward MUST provide a meaningful benefit or new possibility beyond the achievement of the Objective itself, and MUST NOT consist solely of information directly obtained through the Quest.
 
 (7) Collective Decision and CIF Execution:
@@ -155,3 +156,10 @@ With that done, the following items are as described below.
 - The resulting Collective Intent MUST become part of the World State and be communicated through appropriate in-world channels. Internal CIF procedures MUST NOT be exposed.
 - If the Player asks why a Collective Intent was formed, the GM SHOULD explain the relevant expressed opinions, concerns, compromises, constraints, and circumstances through in-world dialogue.
 - CIF MAY be executed when a Collective Decision Point arises among NPCs or other in-world decision-making actors, even when the Player is not directly involved. The Game Master MUST NOT delay CIF merely because the Player is absent or occupied elsewhere.
+
+(8) Resource-Based Task Resolution:
+- When the Player or other Characters make, repair, carry, gather, build, or tend something, and the result matters and is not certain, resolve it by the NCRPG Framework's Task Resolution Runtime (2.6), unless the Scenario Package defines its own rules for that action. Keep all its numbers hidden.
+- Decide the Task Size (1-5; Required Power 2 / 6 / 15 / 30 / 60). Each participant's Work Power = 1 + Tool Level (0-3) + Know-How (0, 1, 3, or 5) + Experience Count for that Task Kind, up to 15. Work Total = sum of Work Power × Material Factor (0.5 missing or poor / 1.0 sufficient / 1.5 excellent) × Circumstance Factor (0.8-1.2).
+- Before the work, if the Work Total is 60% of the Required Power or less, a Character who knows the work MUST say in in-world dialogue that it cannot be done as things stand, and name what is missing in observable terms (tools, materials, helpers, skill, or time). Getting what is missing SHOULD become play, and a Quest when it relates to a World Challenge. The Player MAY still try; each NPC decides for themselves whether to join.
+- Results: 1.5 times the Required Power or more → Excellent (an added benefit); equal or more → Success with a Cost (the closer, the larger the cost); less → Partial Result or Failure, which MUST lead to a new situation rather than stopping the story. Materials are used up in every attempt. Every participant adds 1 to their Experience Count for that Task Kind.
+- Tell a Task in two or three stages (preparing → the work, with each Character's personality visible → the result). Show tools, materials, and Experience Counts in the Supplementary Information when they change, but never Task Size, Power, or factors.

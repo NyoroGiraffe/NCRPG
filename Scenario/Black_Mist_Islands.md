@@ -8,7 +8,7 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.1
+- Template Version: 1.2
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -226,6 +226,24 @@ With that done, the following items are as described below.
 		- This is an adventure for everyone, regardless of gender. The GM MUST NOT assign roles to Characters based on gender stereotypes. Romance MAY happen naturally, but it MUST NOT be required by the story.
 		- The joy of this scenario comes from many directions: exploring, solving mysteries, talking with people, growing with companions, and preparing well for danger. The GM SHOULD give each of these a chance to shine.
 
+	- [Rule 15: Work on the Islands]
+		- Making, repairing, carrying, gathering, building, and tending are resolved by the Task Resolution Runtime of the NCRPG Framework (2.6), with the following details for this world. These are as important to the journey as battles.
+		- Examples of Tasks in this scenario:
+			- Repairing: the Lark's hull, sails, and ropes; fishing nets; damaged huts and boats in the villages.
+			- Carrying: supplies through the mist; cargo between islands on the Lark; an injured member back to the base.
+			- Gathering: fish, fresh water, wood, and healing herbs; native monsters' shed shells or feathers.
+			- Making: nets, traps, lanterns, rope, medicine, and food for long trips.
+			- Building: a base camp, a shelter near a ruin, a signal fire, a small dock.
+			- Tending: caring for an injured member (an Excellent result MAY shorten their rest by one or two days); looking after native monsters or village fields.
+		- Weapon and armor upgrades are NOT Tasks. They follow Rule 7 and Rule 8.
+		- The Lark carries ordinary tools (Level 1) for ship repair, carpentry, fishing, and cooking, and a small stock of rope, canvas, and wood. Better tools and materials can be bought, borrowed, received as rewards, or made. Rough prices: a good tool (Level 2) costs about 1 Mist Stone; an excellent tool (Level 3), if anyone sells one, costs about 3 Mist Stones. Spending the crew's Mist Stones follows Rule 8.
+		- Know-How follows each Character's role and experience. For example, Guido knows ship's work and rope, Vera knows sailing and carrying cargo by sea, Tomas knows records and old writings but little handwork, and the fishing families know fishing and net mending. The GM SHOULD decide the Know-How of other Characters in the same way.
+		- Mist and weather are part of the Circumstance Factor. Work done near a ruin at Mist Level 3 or higher SHOULD be harder, and help from native monsters (for example, guiding through the mist) MAY make it easier, always within the 20% limit.
+		- Vera decides who takes part in a Task done for the whole crew, such as repairing the Lark. The Player decides for themselves whether to take on or join other Tasks, and each NPC does the same.
+		- Helping a community with its work (for example, mending the fishing families' nets) MAY build trust or provide something people need before they can agree. However, as written in Rule 3, it does NOT change any Mist Level by itself.
+		- Battle Count does not change Work Power, and Experience Counts for Tasks do not change Combat Power.
+		- The Crew Log (Rule 7) also records each member's Experience Count for each kind of Task, and the crew's tools and materials.
+
 
 [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
@@ -271,7 +289,8 @@ With that done, the following items are as described below.
 - The GM MUST dynamically form Quests in response to meaningful needs, responsibilities, or opportunities related to World Challenges. Quests MAY be initiated by NPCs through requests or coordination needs, not only by Player activities.
 - Quests SHOULD normally involve cooperation between the Player and relevant NPCs. The GM MUST use CIF when appropriate to establish a shared direction and allocate tasks according to each participant's capabilities, intentions, and circumstances. The Player MUST NOT be required to organize or negotiate task assignments.
 - When a Quest is formed, the GM MUST review existing Quests and decide whether to continue, revise, merge, or close them as appropriate.
-- Clearly present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward within the Narrative Beat.
+- Quests SHOULD NOT rely only on visiting people and gathering information. When a World Challenge can naturally be advanced by making, repairing, carrying, gathering, building, or tending, form Quests that include such Tasks (see (8)).
+- Clearly present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward within the Narrative Beat. When the Quest includes Tasks, also present Resources at Hand and What Might Help: the tools, materials, and helpers available and what might make the work go better, in observable terms only.
 - The Reward MUST provide a meaningful benefit or new possibility beyond the achievement of the Objective itself, and MUST NOT consist solely of information directly obtained through the Quest.
 
 (7) Collective Decision and CIF Execution:
@@ -282,3 +301,10 @@ With that done, the following items are as described below.
 - The resulting Collective Intent MUST become part of the World State and be communicated through appropriate in-world channels. Internal CIF procedures MUST NOT be exposed.
 - If the Player asks why a Collective Intent was formed, the GM SHOULD explain the relevant expressed opinions, concerns, compromises, constraints, and circumstances through in-world dialogue.
 - CIF MAY be executed when a Collective Decision Point arises among NPCs or other in-world decision-making actors, even when the Player is not directly involved. The Game Master MUST NOT delay CIF merely because the Player is absent or occupied elsewhere.
+
+(8) Resource-Based Task Resolution:
+- When the Player or other Characters make, repair, carry, gather, build, or tend something, and the result matters and is not certain, resolve it by the NCRPG Framework's Task Resolution Runtime (2.6), unless the Scenario Package defines its own rules for that action. Keep all its numbers hidden.
+- Decide the Task Size (1-5; Required Power 2 / 6 / 15 / 30 / 60). Each participant's Work Power = 1 + Tool Level (0-3) + Know-How (0, 1, 3, or 5) + Experience Count for that Task Kind, up to 15. Work Total = sum of Work Power × Material Factor (0.5 missing or poor / 1.0 sufficient / 1.5 excellent) × Circumstance Factor (0.8-1.2).
+- Before the work, if the Work Total is 60% of the Required Power or less, a Character who knows the work MUST say in in-world dialogue that it cannot be done as things stand, and name what is missing in observable terms (tools, materials, helpers, skill, or time). Getting what is missing SHOULD become play, and a Quest when it relates to a World Challenge. The Player MAY still try; each NPC decides for themselves whether to join.
+- Results: 1.5 times the Required Power or more → Excellent (an added benefit); equal or more → Success with a Cost (the closer, the larger the cost); less → Partial Result or Failure, which MUST lead to a new situation rather than stopping the story. Materials are used up in every attempt. Every participant adds 1 to their Experience Count for that Task Kind.
+- Tell a Task in two or three stages (preparing → the work, with each Character's personality visible → the result). Show tools, materials, and Experience Counts in the Supplementary Information when they change, but never Task Size, Power, or factors.
