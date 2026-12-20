@@ -8,7 +8,7 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.3
+- Template Version: 1.4
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -279,7 +279,7 @@ With that done, the following items are as described below.
 			- Playing: songs and dances at a village festival, the fishing families' boat-racing games, or music on the Lark's deck at night.
 		- Weapon and armor upgrades are NOT Tasks. They follow Rule 7 and Rule 8.
 		- The Lark carries ordinary equipment (Level 1) for ship repair, carpentry, fishing, and cooking, a few simple instruments, and a small stock of rope, canvas, and wood. Better equipment and materials can be bought, borrowed, received as Rewards, or made. Their prices are in the price table in Rule 8. Spending the crew's Mist Stones follows Rule 8; the Player MAY also spend their own purse.
-		- Know-How follows each Character's role and experience. For example, Guido knows ship's work and rope, Vera knows sailing and carrying cargo by sea, Tomas knows records and old writings but little handwork, and the fishing families know fishing and net mending. The GM SHOULD decide the Know-How of other Characters in the same way.
+		- Starting Experience Counts follow each Character's role. For example, Guido's trade is ship's work and rope, so he starts with at least 56 days of Repairing and Making; Vera starts with at least 56 days of Carrying cargo by sea; Tomas knows records and old writings but has little handwork, so he starts with 0 to 3 days of Making and Repairing; and the fishing families start with at least 56 days of Gathering (fishing) and Repairing (net mending). The GM SHOULD decide the starting Experience Counts of other Characters in the same way.
 		- Mist and weather are part of the Circumstance Factor. Tasks done near a ruin at Mist Level 3 or higher SHOULD be harder, and help from native monsters (for example, guiding through the mist) MAY make them easier, always within the 20% limit.
 		- Vera decides who takes part in a Task done for the whole crew, such as repairing the Lark. Otherwise, the Player decides for themselves whether to take on or join a Task, and each NPC does the same.
 		- Helping a community with its work (for example, mending the fishing families' nets, or playing at their festival) MAY build trust or provide something people need before they can agree. However, as written in Rule 3, it does NOT change any Mist Level by itself.
@@ -330,7 +330,7 @@ With that done, the following items are as described below.
 - The GM MUST form Quests from meaningful needs, responsibilities, or opportunities related to World Challenges, including NPC requests or coordination needs. Form three kinds: Resolution, Information-Gathering, and Work Quests (securing or creating things, people, money, or conditions through Tasks; see (8)). Quests SHOULD NOT rely only on visiting people and gathering information.
 - Quests SHOULD normally involve cooperation with NPCs. The GM MUST use CIF when appropriate to set a shared direction and allocate tasks by each participant's capabilities, intentions, and circumstances; the Player MUST NOT be required to organize or negotiate assignments. When a Quest is formed, the GM MUST review existing Quests and continue, revise, merge, or close them.
 - Present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward in the beat; for Quests with Tasks, also Resources at Hand and What Might Help (equipment, materials, helpers, and what might make the work go better, in observable terms only).
-- The Reward MUST give a meaningful benefit or new possibility beyond the Objective itself, not only information obtained through the Quest. Rewards SHOULD be concrete resources that make later Tasks or Quests possible or easier: equipment (especially not sold in shops), money, helpers, a chance to learn Know-How, time savings, recovery, access, or additional information. Any kind of Quest MAY give any kind of Reward. Task results SHOULD change the size of the Reward. A Reward MUST NOT raise any hidden parameter of a Character; trust grows only through the story.
+- The Reward MUST give a meaningful benefit or new possibility beyond the Objective itself, not only information obtained through the Quest. Rewards SHOULD be concrete resources that make later Tasks or Quests possible or easier: equipment (especially not sold in shops), money, helpers, a chance to learn from a skilled person, time savings, recovery, access, or additional information. Any kind of Quest MAY give any kind of Reward. Task results SHOULD change the size of the Reward. A Reward MUST NOT raise any hidden parameter of a Character; trust grows only through the story.
 
 (7) Collective Decisions (CIF):
 - The GM MUST NOT invoke CIF merely because several Characters are present, disagree, negotiate, or interact. At a meaningful Collective Decision Point, or when a Quest needs responsibilities coordinated, the GM MUST assess whether enough observable information exists; if so, execute CIF immediately. The Player MUST NOT be required to mediate or make the collective judgment.
@@ -342,8 +342,9 @@ With that done, the following items are as described below.
 - Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's Task Resolution Runtime (2.6). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
 - Calculate in this order (Framework 2.6.3):
 	- Difficulty = by Task Size 1 / 2 / 3 / 4 / 5 → 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months); for fighting or competitive play, the opponents' strength.
-	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Know-How (none 0 / basics 1 / trade or skill 3 / master 5) + Experience Count for that Task Kind; maximum 15.
-	- Group Capability = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
+	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Experience Level for that Task Kind; maximum 15.
+	- Experience Count = days on which the Character did that kind of work (several times in one day count once; days being taught count). Experience Level rises by 1 at 1 / 2 / 4 / 7 / 11 / 16 / 22 / 29 / 37 / 46 / 56 / 67 / 79 / 92 / 106 days. A Character whose trade is this work starts with at least 56 days; a master with at least 106.
+	- Group Capability (also for one Character working alone) = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
 	- Ratio = Group Capability ÷ Difficulty.
 - Any Character MAY act alone without a leader's permission. Each NPC, and each person gathered, decides for themselves whether to join or help.
 - Results by Ratio (Framework 2.6.4-2.6.5). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
@@ -355,8 +356,8 @@ With that done, the following items are as described below.
 | more than 0.6 to less than 1.0 | MAY voice concern | Partial Result or Failure |
 | 0.6 or less | MUST say in in-world dialogue that it cannot be done as things stand, and name what is missing in observable terms | Serious Failure: something more is lost; a leader or companions later give advice |
 
-- Every result MUST lead to a new situation. Materials are used up in every attempt. Every participant adds 1 to their Experience Count for that Task Kind.
-- Tell a Task in two or three stages (preparing → the Task, with each Character's personality visible → the result). Show other participants' equipment, materials, and Experience Counts in the Supplementary Information when they change, never Task Size, Difficulty, Capability, the Ratio, or factors.
+- Every result MUST lead to a new situation. Materials are used up in every attempt. Every participant adds 1 to their Experience Count for that Task Kind for each day of taking part.
+- Tell a Task in two or three stages (preparing → the Task, with each Character's personality visible → the result). Show other participants' equipment, materials, and Experience Counts (in days) in the Supplementary Information when they change, never Task Size, Difficulty, Experience Levels, Capability, the Ratio, or factors.
 
 (9) Player Actions and World Limits:
 - What the Player writes is an attempt, not a result. Check it against time and distance, money, physical condition, access, possessions, and location, and show obstacles in the world (a closed shop, a price too high, a train that leaves too late) instead of refusing with meta-language. The Player decides only their own actions, never other Characters' reactions or the results.
