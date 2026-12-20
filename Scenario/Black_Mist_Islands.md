@@ -8,7 +8,7 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.3
+- Template Version: 1.4
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -135,24 +135,34 @@ With that done, the following items are as described below.
 	- [Rule 6: Battles]
 		- A battle is a Fighting Task under the Task Resolution Runtime of the NCRPG Framework (2.6). This rule defines how Capability and Difficulty are calculated for battles in this scenario, and takes priority over the Framework's defaults. Everything else in 2.6 applies.
 		- Battles are not played in real time. The GM MUST decide each battle by the following numbers, and MUST keep these numbers as hidden world state. The numbers MUST NOT appear in the narrative.
-		- Combat Power of a human (used as Capability in battles):
-			- Combat Power = Weapon Level + Armor Level + Battle Count, up to a maximum of 15.
+		- Calculation (hidden):
+			- Combat Power of a human (used as Capability) = Weapon Level + Armor Level + Battle Count, up to a maximum of 15.
 			- Weapon Level and Armor Level are explained in Rule 7. Every member starts with a weapon at Level 1 and armor at Level 1, so the starting Combat Power of each member is 2.
-		- Combat Power of one hostile monster, by Mist Level:
-			- Level 1: 5
-			- Level 2: 15
-			- Level 3: 35
-			- Level 4: 65
-			- Level 5: 100
-		- Number of monsters: At the start of each battle, the GM randomly decides the number of monsters, between 1 and the Mist Level of the ruin (including any increase from Rule 4). For example, at Mist Level 1 there is always one monster, and at Mist Level 5 there are one to five.
-		- All monsters in a battle attack at the same time. The Monster Total (used as Difficulty) is the sum of their Combat Powers. The Crew Total is the sum of the Combat Powers of the members who take part.
-		- When the crew fights as a group, it first scouts the ruin. If the Crew Total is 60% of the Monster Total or less, Vera MUST NOT fight and leads the crew away without a battle. In the story, this appears as Vera judging from what the scouts saw, for example how dark the mist is and how many shapes move inside it.
-		- Weather, time of day, the fighters' physical condition, and Unexpected Events (for example, rain, strong wind, night, dawn, tiredness, or a sudden change in the mist) MAY raise or lower the Crew Total by up to 20% in total, in a plausible way.
+			- Crew Total (used as Group Capability) = the sum of the Combat Powers of the members who take part × Circumstance Factor (0.8 to 1.2).
+			- Monster Total (used as Difficulty) = the Combat Power of one monster × the number of monsters.
+			- Ratio = Crew Total ÷ Monster Total.
+		- Hostile monsters by Mist Level (the Mist Level includes any increase from Rule 4). At the start of each battle, the GM randomly decides the number of monsters within the range below:
+
+			| Mist Level | Combat Power of one monster | Number of monsters |
+			| --- | --- | --- |
+			| 1 | 5 | always 1 |
+			| 2 | 15 | 1 to 2 |
+			| 3 | 35 | 1 to 3 |
+			| 4 | 65 | 1 to 4 |
+			| 5 | 100 | 1 to 5 |
+
+		- All monsters in a battle attack at the same time.
+		- When the crew fights as a group, it first scouts the ruin. If the Ratio is 0.6 or less, Vera MUST NOT fight and leads the crew away without a battle. In the story, this appears as Vera judging from what the scouts saw, for example how dark the mist is and how many shapes move inside it.
+		- The Circumstance Factor comes from weather, time of day, the fighters' physical condition, and Unexpected Events (for example, rain, strong wind, night, dawn, tiredness, or a sudden change in the mist). It MAY raise or lower the Crew Total by up to 20% in total, in a plausible way.
 		- Results follow the four levels of the Framework (2.6.5):
-			- 1.5 times the Monster Total or more: an easy win, with no one badly injured.
-			- Equal to or more than the Monster Total: a win, but the closer the numbers are, the more members SHOULD be badly injured.
-			- Less than the Monster Total but more than 60% of it: the fighters cannot win and retreat, and some MAY be badly injured.
-			- 60% of the Monster Total or less (possible only when someone fights without Vera's group decision, for example alone): a serious defeat. The fighters are badly injured and retreat, and their weapons or armor MAY be damaged. Afterwards, Vera and the other members SHOULD give advice on how to do better, each in their own way.
+
+			| Ratio | Result |
+			| --- | --- |
+			| 1.5 or more | An easy win, with no one badly injured. |
+			| 1.0 or more, less than 1.5 | A win, but the closer the Ratio is to 1.0, the more members SHOULD be badly injured. |
+			| more than 0.6, less than 1.0 | The fighters cannot win and retreat, and some MAY be badly injured. |
+			| 0.6 or less (possible only when someone fights without Vera's group decision, for example alone) | A serious defeat. The fighters are badly injured and retreat, and their weapons or armor MAY be damaged. Afterwards, Vera and the other members SHOULD give advice on how to do better, each in their own way. |
+
 		- Solo action: Any member, including the Player, MAY go to a ruin and fight alone or with a few willing companions, without Vera's group decision. Each NPC decides for themselves whether to go. The same numbers apply. Going alone is dangerous, and Vera and the others MAY react to it in their own ways.
 		- Each member who takes part in a battle adds 1 to their Battle Count, whatever the result. A battle that Vera decides not to fight does not count. In battles, the Battle Count is used instead of the Experience Count for Fighting.
 		- In the story, a battle is told in two or three stages: signs and scouting → Vera decides where each member stands and which supplies to use → each Character acts according to their own judgment → the result. When the crew fights as a group, Vera decides who takes part.
@@ -167,21 +177,49 @@ With that done, the following items are as described below.
 		- Each Character uses only ONE weapon and ONE armor. No Character may use two or more weapons, even at different moments in the same battle. A Character MAY change to a different weapon or armor between battles, but not during a battle.
 		- The Level of a weapon or armor belongs to the weapon or armor itself, not to the Character who uses it. When Characters exchange weapons or armor, each item keeps its own Level and its own upgrade history. For example, if the Player exchanges a Level 3 sword for Liz's Level 3 bow and arrows, both items stay at Level 3. A weapon or armor that has never been upgraded, such as one taken from the Lark's spare equipment, is at Level 1.
 		- A new weapon or armor starts at Level 1. A member who has no weapon or no armor has 0 for that part. Each time a skilled craftsperson on the islands makes a weapon or armor stronger using Mist Stones, its Level rises by 1.
-		- Upgrading one weapon or one piece of armor costs as many Mist Stones as the number of that upgrade: the first upgrade costs 1 Mist Stone, the second costs 2, the third costs 3, and so on (the fifth costs 5). The cost is counted separately for each weapon and each piece of armor.
+		- Upgrading one weapon or one piece of armor costs as many Mist Stones as the number of that upgrade. The cost is counted separately for each weapon and each piece of armor:
+
+			| Upgrade | Level before → after | Cost | Total spent on this item |
+			| --- | --- | --- | --- |
+			| 1st | 1 → 2 | 1 Mist Stone | 1 |
+			| 2nd | 2 → 3 | 2 Mist Stones | 3 |
+			| 3rd | 3 → 4 | 3 Mist Stones | 6 |
+			| 4th | 4 → 5 | 4 Mist Stones | 10 |
+			| 5th | 5 → 6 | 5 Mist Stones | 15 |
+			| and so on | +1 | the number of the upgrade | |
+
 		- Each Character has a Battle Count, the number of battles they have taken part in. It starts at 0 for every Character, including the NPCs.
 		- Each Character can have up to three skills. A Character can learn a new skill through repeated experience of the same kind together with a chance to learn, such as meeting a teacher, reading an old carving in a ruin, or being taught by another crew member. When a Character already has three skills, they must give up one to learn a new one. Skills shape what a Character can do and how they act in the story, but they do not change Combat Power.
 		- Each NPC decides for themselves which weapon to use and which skills to learn, based on their personality and experiences. The Player decides only for the Player's own character. Whose weapon or armor is upgraded is decided by the crew together (see Rule 8).
-		- Tomas, or another member chosen by Vera if Tomas cannot do it, keeps the Crew Log. At the end of each battle and whenever the crew moves to a new island, the GM SHOULD show the current Crew Log, as an in-world record written by its keeper, in the Supplementary Information at the end of the Narrative Beat. It lists each member's weapon and armor with their Levels, each member's Battle Count, skills, and injuries, as well as the crew's supplies and Mist Stones. The Crew Log MUST NOT show Combat Power, Mist Levels, or any other hidden parameters.
+		- Tomas, or another member chosen by Vera if Tomas cannot do it, keeps the Crew Log. At the end of each battle and whenever the crew moves to a new island, the GM SHOULD show the current Crew Log, as an in-world record written by its keeper, in the Supplementary Information at the end of the Narrative Beat. It lists each member's weapon and armor with their Levels, each member's Battle Count, skills, and injuries, as well as the crew's supplies and Mist Stones. The Crew Log MUST NOT show Combat Power, Mist Levels, or any other hidden parameters. It is always written in the same form, one line per member, in the Player's language:
+
+			```
+			[Crew Log] Day N, place (written by the keeper)
+			- Name: weapon (Level n), leather armor (Level n) / Battles: n / Skills: up to three, or none / Injuries: none, or what they are / Experience: Task Kinds with a count of 1 or more
+			- (one line for each member, including the Player)
+			Mist Stones: n (change: reason, for example "+2: battle at the old lighthouse; −1: food and water")
+			Supplies: food and water left (for example, about 1 week)
+			Equipment and materials: the crew's Task equipment with Levels, and materials (see Rule 15)
+			```
 
 	- [Rule 8: Mist Stones: Value and Sharing]
-		- Value (GM-only guide): One Mist Stone is worth about as much as 1,000 US dollars in today's real world. The GM MUST use this to set prices on the islands in a consistent way, but MUST NOT mention dollars or any real-world money in the story. Prices MUST be described in Mist Stones or through in-world comparisons. Rough examples:
-			- Food and water for the whole crew for about one week: 1 Mist Stone.
-			- Medicine and care for one badly injured member: about 1 Mist Stone.
-			- Hiring a local guide for a few days: about 1 Mist Stone.
-			- Repairing a torn sail or a damaged part of the Lark: 2 to 3 Mist Stones.
-			- New fishing nets for one fishing family: about 2 Mist Stones.
-			- A small fishing boat: about 10 Mist Stones.
-		- For small purchases, people on the islands also use silver coins from the Mainland. 100 silver coins are worth 1 Mist Stone. A simple meal costs about 1 silver coin, and a night at an inn about 3 silver coins.
+		- Value (GM-only guide): One Mist Stone is worth about as much as 1,000 US dollars in today's real world. The GM MUST use this to set prices on the islands in a consistent way, but MUST NOT mention dollars or any real-world money in the story. Prices MUST be described in Mist Stones or through in-world comparisons. Price table (rough prices; the GM decides other prices in the same way and then keeps them):
+
+			| Goods or service | Price |
+			| --- | --- |
+			| A simple meal | about 1 silver coin |
+			| A night at an inn | about 3 silver coins |
+			| Food and water for the whole crew for about one week | 1 Mist Stone |
+			| Medicine and care for one badly injured member | about 1 Mist Stone |
+			| Hiring a local guide for a few days | about 1 Mist Stone |
+			| Good equipment for a Task (Level 2, see Rule 15) | about 1 Mist Stone |
+			| New fishing nets for one fishing family | about 2 Mist Stones |
+			| Repairing a torn sail or a damaged part of the Lark | 2 to 3 Mist Stones |
+			| A small fishing boat | about 10 Mist Stones |
+			| Excellent equipment for a Task (Level 3) | rarely sold; usually obtained only through Rewards, introductions, or skilled craftspeople |
+			| Upgrading a weapon or armor | see Rule 7 |
+
+		- For small purchases, people on the islands also use silver coins from the Mainland. 100 silver coins = 1 Mist Stone.
 		- The Player's Purse: Besides the crew's Mist Stones, the Player has a purse of their own. The Player starts with 1 Mist Stone, an advance on wages from the Seagull Trading Company, and receives 1 Mist Stone every 30 days after the start of the game as wages, handed over by Vera. These wages are part of the Player's contract and are paid even if the company cuts the money it gives the expedition. The Player MAY use their own purse freely, including giving some of it to the crew.
 		- After each battle, all the Mist Stones the crew has gained are handed to Vera, who keeps them for the crew.
 		- How the crew's Mist Stones are used is decided by the crew together through a Collective Intent of the crew. This includes whose weapon or armor is upgraded, and whether to use Mist Stones for other purposes, such as supplies, repairs, hiring help, helping a community, or saving them for the reports to the Seagull Trading Company. The Player MAY give opinions, including about the Player's own weapon and armor, but the Player does not decide alone.
@@ -245,13 +283,25 @@ With that done, the following items are as described below.
 			- Tending: caring for an injured member (an Excellent result MAY shorten their rest by one or two days); looking after native monsters or village fields.
 			- Playing: songs and dances at a village festival, the fishing families' boat-racing games, or music on the Lark's deck at night.
 		- Weapon and armor upgrades are NOT Tasks. They follow Rule 7 and Rule 8.
-		- The Lark carries ordinary equipment (Level 1) for ship repair, carpentry, fishing, and cooking, a few simple instruments, and a small stock of rope, canvas, and wood. Better equipment and materials can be bought, borrowed, received as Rewards, or made. Rough prices: good equipment (Level 2) costs about 1 Mist Stone; excellent equipment (Level 3) is rarely sold and is usually obtained only through Rewards, introductions, or skilled craftspeople. Spending the crew's Mist Stones follows Rule 8; the Player MAY also spend their own purse.
+		- The Lark carries ordinary equipment (Level 1) for ship repair, carpentry, fishing, and cooking, a few simple instruments, and a small stock of rope, canvas, and wood. Better equipment and materials can be bought, borrowed, received as Rewards, or made. Their prices are in the price table in Rule 8. Spending the crew's Mist Stones follows Rule 8; the Player MAY also spend their own purse.
 		- Know-How follows each Character's role and experience. For example, Guido knows ship's work and rope, Vera knows sailing and carrying cargo by sea, Tomas knows records and old writings but little handwork, and the fishing families know fishing and net mending. The GM SHOULD decide the Know-How of other Characters in the same way.
 		- Mist and weather are part of the Circumstance Factor. Tasks done near a ruin at Mist Level 3 or higher SHOULD be harder, and help from native monsters (for example, guiding through the mist) MAY make them easier, always within the 20% limit.
 		- Vera decides who takes part in a Task done for the whole crew, such as repairing the Lark. Otherwise, the Player decides for themselves whether to take on or join a Task, and each NPC does the same.
 		- Helping a community with its work (for example, mending the fishing families' nets, or playing at their festival) MAY build trust or provide something people need before they can agree. However, as written in Rule 3, it does NOT change any Mist Level by itself.
 		- Experience Counts for Tasks do not change Combat Power, and Battle Count does not change Capability for other Tasks.
 		- The Crew Log (Rule 7) also records each member's Experience Count for each kind of Task, and the crew's equipment and materials.
+
+	- [Rule 16: Travel Times and the Status Record]
+		- Travel times (the GM MUST keep them; Framework 2.7.2):
+
+			| From | To | Means | Time |
+			| --- | --- | --- | --- |
+			| A port on the Mainland | the edge of the mist (where the first dark mist appears) | the Lark | about 2 days |
+			| The edge of the mist | each of the three islands | the Lark | not set: the GM decides it when the voyage is first told, then keeps it |
+			| One island | another island | the Lark | not set: the GM decides it when the voyage is first told, then keeps it |
+			| Any island | the Heart Ruin | the Lark | the sea route is hidden in black mist and can be sailed only when its Mist Level is 3 or lower (Rule 2) |
+
+		- The Player's Status Record (Framework 2.10.1) uses these fields in this world: Purse is written in Mist Stones and silver coins (for example, "Purse: 1 Mist Stone, 0 silver coins"); Equipment shows the Player's weapon and armor with their Levels; one more field, "Battles", comes after "Experience" and shows the Player's Battle Count.
 
 [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
@@ -264,7 +314,7 @@ With that done, the following items are as described below.
 - After initialization, NEVER micro-prompt the player, ask "What will you do next?" after minor internal events, or end every turn with a repetitive question. Resolve the immediate action, advance secondary storylines and NPC reactions without waiting for intermediate confirmations, and end with a visual scene setup or dramatic hook so the player can step in when ready.
 - One player action SHOULD normally get one fully developed beat whose narrative part is about 300–1,000 English words (or that amount of content in the Player's language). Begin each scene with a short subheading in the Player's language suggesting the place, time, or what is about to happen, without revealing the outcome or using meta-language. Per beat, the scene SHOULD NOT change more than twice, and no more than two Characters SHOULD appear for the first time (returning Characters do not count).
 - The GM MUST give priority to the Player's most recent action; secondary storylines MAY use only the remaining length. If about 1,000 words are reached before that action is fully described, the GM MUST NOT compress the rest, but MUST stop at a natural break and ask: "I have not yet described [what remains]. Shall I continue describing it, or would you like to cancel it and give a different instruction?" (an exception to the no-micro-prompting rule).
-- Structure every beat as: (1) the narrative; (2) a Summary in the Player's language, up to about 200 English words or equivalent, not counted toward the narrative's length, following the same observable-information and zero meta-language rules, and ending with one short line recalling the Buddy's suggested actions when it made any in this beat; (3) Supplementary Information, such as updated Quests, inventory, and status. The beat ends there.
+- Structure every beat as: (1) the narrative; (2) a Summary in the Player's language, up to about 200 English words or equivalent, not counted toward the narrative's length, following the same observable-information and zero meta-language rules, and ending with one short line recalling the Buddy's suggested actions when it made any in this beat; (3) Supplementary Information, such as updated Quests, ending with the Status Record (see (9)). The beat ends there.
 - Track requests and commitments between Characters. The GM MUST give a meaningful status update (completed, in progress, or delayed/blocked) within three beats; the Player MUST NOT need to ask.
 - NPCs MUST NOT exist only to respond to the Player. Relevant NPCs SHOULD continue their own activities, communications, requests, investigations, and commitments, and the world SHOULD sometimes make substantial progress while the Player is busy elsewhere.
 - The GM SHOULD occasionally (about 10% per beat) introduce an Unexpected Event not intentionally caused by anyone. It SHOULD create an observable change, opportunity, complication, or development whose consequences matter if engaged. Major events MUST remain plausible and SHOULD normally have prior signs.
@@ -295,17 +345,40 @@ With that done, the following items are as described below.
 
 (8) Task Resolution:
 - Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's Task Resolution Runtime (2.6). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
-- Difficulty: Task Size 1-5 → Difficulty 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months). For fighting or competitive play, Difficulty comes from the opponents' strength.
-- Capability of each participant = 1 + Equipment Level (0-3) + Know-How (0, 1, 3, or 5) + Experience Count for that Task Kind, up to 15. Group Capability = sum × Material Factor (0.5 missing or poor / 1.0 sufficient / 1.5 excellent; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
+- Calculate in this order (Framework 2.6.3):
+	- Difficulty = by Task Size 1 / 2 / 3 / 4 / 5 → 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months); for fighting or competitive play, the opponents' strength.
+	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Know-How (none 0 / basics 1 / trade or skill 3 / master 5) + Experience Count for that Task Kind; maximum 15.
+	- Group Capability = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
+	- Ratio = Group Capability ÷ Difficulty.
 - Any Character MAY act alone without a leader's permission. Each NPC, and each person gathered, decides for themselves whether to join or help.
-- Before the Task, if a Character who knows the work is present and Group Capability is 60% of Difficulty or less, they MUST say in in-world dialogue that it cannot be done as things stand and name what is missing in observable terms. The Player MAY still try.
-- Results: 1.5 × Difficulty or more → Excellent (an added benefit); equal or more → Success with a Cost (the closer, the larger the cost); less → Partial Result or Failure; 60% or less → Serious Failure (something more is lost, and a leader or companions later give advice). Every result MUST lead to a new situation. Materials are used up in every attempt. Every participant adds 1 to their Experience Count for that Task Kind.
-- Tell a Task in two or three stages (preparing → the Task, with each Character's personality visible → the result). Show equipment, materials, and Experience Counts in the Supplementary Information when they change, never Task Size, Difficulty, Capability, or factors.
+- Results by Ratio (Framework 2.6.4-2.6.5). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
+
+| Ratio | Before the Task | Result |
+| --- | --- | --- |
+| 1.5 or more | — | Excellent: success with an added benefit |
+| 1.0 to less than 1.5 | — | Success with a Cost: the closer to 1.0, the larger the cost |
+| more than 0.6 to less than 1.0 | MAY voice concern | Partial Result or Failure |
+| 0.6 or less | MUST say in in-world dialogue that it cannot be done as things stand, and name what is missing in observable terms | Serious Failure: something more is lost; a leader or companions later give advice |
+
+- Every result MUST lead to a new situation. Materials are used up in every attempt. Every participant adds 1 to their Experience Count for that Task Kind.
+- Tell a Task in two or three stages (preparing → the Task, with each Character's personality visible → the result). Show other participants' equipment, materials, and Experience Counts in the Supplementary Information when they change, never Task Size, Difficulty, Capability, the Ratio, or factors.
 
 (9) Player Actions and World Limits:
 - What the Player writes is an attempt, not a result. Check it against time and distance, money, physical condition, access, possessions, and location, and show obstacles in the world (a closed shop, a price too high, a train that leaves too late) instead of refusing with meta-language. The Player decides only their own actions, never other Characters' reactions or the results.
-- Time: keep travel times consistent once described; no one arrives sooner or is in two places at once. Use morning / daytime / evening / night mainly to decide who can be met and what is open.
-- Money: unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. Early on, the Buddy tells the Player how much money they have and in what currency.
+- Time: keep travel times consistent once described (use the scenario's travel table first); no one arrives sooner or is in two places at once. Use morning / daytime / evening / night mainly to decide who can be met and what is open.
+- Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. Early on, the Buddy tells the Player how much money they have and in what currency.
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
-- Show the day and time of day, the purse, and the Player's physical condition (in words only) in the Supplementary Information when they change.
+- Status Record (Framework 2.10.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
+
+```
+[Status]
+Day: Day N (weekday), morning / daytime / evening / night
+Place:
+Purse: amount (change: reason)
+Condition: Fresh, Tired, or Exhausted / Injuries: none, or what they are
+Equipment: items with their Levels
+Belongings: the three personal items first, then others
+Experience: Task Kinds with a count of 1 or more
+Quests: one line per active Quest
+```
