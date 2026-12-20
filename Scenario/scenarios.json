@@ -1,0 +1,20 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%}
+  Raw Markdown source of every scenario in this folder, used by the
+  "Copy scenario" buttons (assets/js/copy-scenario.js).
+  New scenarios added to Scenario/ are picked up automatically.
+{%- endcomment -%}
+{%- assign sep = "" -%}
+{
+{%- for s in site.pages -%}
+  {%- assign ext = s.name | split: "." | last -%}
+  {%- if s.dir == "/Scenario/" and ext == "md" %}
+  {%- capture raw -%}{% include_relative {{ s.name }} %}{%- endcapture %}
+  {{ sep }}{{ s.name | remove: ".md" | jsonify }}: {{ raw | jsonify }}
+  {%- assign sep = "," -%}
+  {%- endif -%}
+{%- endfor %}
+}

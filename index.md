@@ -20,7 +20,7 @@ Rather than choosing from predetermined options, the story unfolds in real time 
 
 Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative Cultivation Role-Playing Game)” framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)—a new initiative derived from my GitHub project to build a dataset based on the novel [***"Experi-City Hanasaka"***](https://nyorogiraffe.github.io/Experi-City/)—along with aGuidance for Playing NCRPG.
 
-To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin.
+To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin. The **📋 Copy scenario** button next to each scenario copies the whole text (from “I would like to …” to the end of the system directives) in one click.
 
 * [**School Festival**](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival.html)
    * At a small high school, your class has five weeks to put on a 30-minute play based on a folk tale or a classic story. With little stage time, a small budget, classmates who rarely agree, and rumors of trouble with another school, how will the festival turn out?
