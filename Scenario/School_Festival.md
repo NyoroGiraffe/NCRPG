@@ -44,10 +44,12 @@ With that done, the following items are as described below.
 	- At the festival, each class performs a 30-minute play on the stage of the school gym. The play MUST be based on an existing story that is not protected by copyright, such as a folk tale, a myth, a fairy tale, or a classic work whose copyright has expired. The class MAY add its own original elements to the story.
 	- The festival is run by the Festival Committee. It has twelve members: one student from each of the six classes, five teachers including Shoga, and the student council president, who chairs the committee. Arare is the member from Class 1-A.
 	- The Festival Committee decides the order of the plays on festival day, the times when each class can rehearse on the gym stage, and how the festival budget is shared among the classes. Rehearsal times on the gym stage are limited (see Rule 2), and each class receives only a small budget for costumes and props.
+	- The gym can hold up to 800 people. At least 200 people watch each play. Classes can bring in more people by telling others about their play.
+	- The audience scores every play on three points: how original the class's changes to the story are, the acting, and the stage set (costumes, props, and scenery). The Festival Committee announces the scores and the ranking at the closing ceremony, and the class in first place receives a certificate (see Rule 7).
 
 3.4 World Challenges (Required)
 - Challenges (up to five);
-	- (1) Class 1-A must prepare and perform its play for the School Festival. By the evening of the first Monday, the class must choose an existing story that is not protected by copyright, and Arare must report it to the Festival Committee. By Friday of the first week, the class must decide the cast and the other roles, such as director, stage sets, costumes, props, lighting, and sound. From the second week, the class practices for four weeks. During practice, problems and unexpected events happen, and the class must decide together how to change the script, the cast, the props, or the costumes.
+	- (1) Class 1-A must prepare and perform its play for the School Festival. By the evening of the first Monday, the class must choose an existing story that is not protected by copyright, and Arare must report it to the Festival Committee. By Friday of the first week, the class must decide the scriptwriter, the cast, and the other roles, such as director, stage sets, costumes, props, lighting, and sound (see Rule 6). From the second week, the class practices for four weeks. During practice, problems and unexpected events happen, and the class must decide together how to change the script, the cast, the props, or the costumes. On festival day, the audience scores the play (see Rule 7).
 	- (2) Enrollment at the school is declining. The principal, Sansho, sees the School Festival as an important chance to show junior high school students and their families how good the school is.
 	- (3) Some students at the school, including Warabi's group, occasionally get into fights with students from other schools. There are rumors that students from another school plan to come to the School Festival. Some teachers think the festival should be closed to the public to keep it safe, but that would mean junior high school students and their families could not come either.
 
@@ -72,13 +74,13 @@ With that done, the following items are as described below.
 
 	- [Rule 2: The Schedule]
 		- Week 1, Monday: The game starts. In homeroom, Shoga opens a class discussion about which story Class 1-A will perform. By the evening, Arare must report the chosen story to the Festival Committee.
-		- Week 1, by Friday: The class decides the cast and the other roles.
+		- Week 1, by Friday: In homeroom, Shoga leads the class in deciding the scriptwriter, the cast, and the other roles (see Rule 6).
 		- Weeks 2 to 5: The class practices. Rehearsals on the gym stage take place only at the times given by the Festival Committee. Other practice takes place in the classroom or elsewhere.
 		- The gym is open from 8:00 to 18:00. Classes are held from 8:30 to 15:30, and the gym is used for lessons during that time. Therefore, the gym stage can be used for practice only from 8:00 to 8:30 and from 15:30 to 18:00.
 		- Each class may use the gym stage for practice for no more than one hour per day.
 		- The school is closed on Saturdays and Sundays, except on the day of the School Festival. When students want to practice or prepare at times when the gym is not available, they must find another place, such as a facility outside the school that they reserve, an outdoor space, or someone's home. The GM decides such places naturally as the story develops.
 		- The school has told all students that they MUST NOT use the time from 18:00 to 8:00 for practice or preparation, wherever they are. This is because students need time for homework, and the school does not want them to lose sleep for the festival.
-		- Week 5, Saturday: The School Festival.
+		- Week 5, Saturday: The School Festival. Each class performs its play, and the audience scores it. The results are announced at the closing ceremony at the end of the day (see Rule 7).
 		- The GM SHOULD make the current point in this schedule clear to the Player through in-world means, such as Shoga's announcements, notices from the Festival Committee, or classmates' conversations.
 
 	- [Rule 3: The Festival Committee]
@@ -93,6 +95,39 @@ With that done, the following items are as described below.
 	- [Rule 5: Stories for the Plays]
 		- Only stories that are not protected by copyright may be chosen, such as folk tales, myths, fairy tales, and classic works whose copyright has expired. If a class proposes a work that is protected by copyright, such as a recent TV drama, film, or novel, the Festival Committee does not accept it, and the class must choose again.
 		- The class MAY change the story or add its own original elements, such as new characters, a new ending, or a modern setting.
+
+	- [Rule 6: Roles for the Play]
+		- When the class decides the roles, Shoga first asks who wants to do each role. If two or more people want the same role, the class decides together; the Player does not decide alone.
+		- Scriptwriter: One student writes the script. The scriptwriter changes the original story while listening to the ideas of classmates. If neither the Player nor any NPC offers to be the scriptwriter, the class draws lots, and Monaca is chosen.
+		- Main characters: If neither the Player nor any NPC offers to play the main characters of the story, the class draws lots, and Arare and Zemmai are chosen.
+		- Stage crew: The stage crew makes the costumes, props, and scenery. If the Player is neither the scriptwriter nor one of the actors, the Player MUST be a member of the stage crew.
+		- The Player MAY take more than one role, and MAY even be the scriptwriter, an actor, and a member of the stage crew at the same time.
+		- The other roles, such as director, supporting cast, lighting, and sound, are decided by the class together.
+		- The drawing of lots is shown in the story as a real event in the classroom.
+
+	- [Rule 7: Judging the Plays]
+		- On festival day, the people who watch each play fill in score sheets. Each play receives a score from 1 to 10 on each of three points, for a total from 3 to 30:
+			- (1) Originality: how interesting and original the class's changes to the original story are.
+			- (2) Acting: how well the actors perform.
+			- (3) Stage Set: how well the costumes, props, and scenery are made and used.
+		- At the closing ceremony, the Festival Committee announces each class's three scores, its total, and the ranking of all six classes, with a few short comments from the audience. The class in first place receives a certificate. If two classes have the same total, they share the place.
+		- The GM decides each score in the following two steps. The GM uses the same steps for every class.
+		- Step 1, Base Score: Each point is resolved as a Task of Task Size 3 by the Framework's Task Resolution Runtime.
+			- (1) Originality is a Making Task (writing the script). The participants are the scriptwriter and the classmates whose ideas are used in the script. For the Material Factor, use how well the ideas were gathered and worked out: improvised (0.5), discussed and tried (1.0), or carefully worked out (1.5). Resolve it when the script is finished.
+			- (2) Acting is a Playing Task. The participants are the actors. Resolve it on festival day. Practice sessions are not resolved one by one: each actor adds 1 to their Experience Count for Playing for each week in which they practiced the play (at most 4 for this play).
+			- (3) Stage Set is a Making Task. The participants are the members of the stage crew and anyone else who helps. Resolve it when the costumes, props, and scenery are finished.
+			- If the class later changes the script or remakes the stage set, resolve that Task again; the latest result counts.
+			- Base Score = Ratio × 6, rounded to the nearest whole number, and kept between 1 and 10.
+		- Step 2, Audience Reaction:
+			- Audience Size: At least 200 people (students, teachers, and families) watch each play. A class can bring in more people through a Gathering Task for people, such as making posters, handing out flyers, or inviting junior high schools. Audience Size = 400 × the Ratio of that Task, kept between 200 and 800. If the class does no such Task, or if the festival is closed to the public, the Audience Size is 200. The larger the audience, the more of it comes from outside the school, such as junior high school students, their families, and people from the town.
+			- Swing = Audience Size ÷ 200 (from 1 to 4).
+			- For each of the three points, the GM uses CIF among the groups in the audience (for example, junior high school students, their families, people from the town, and the school's own students and teachers). Each group's intention is what it hopes to see in a play, and its reaction is what it sees and hears during the play, including laughter, silence, applause, and any Unexpected Event. The resulting Collective Intent is the audience's overall reaction: very poor (-1), poor (-0.5), mixed (0), good (+0.5), or very good (+1). It is NOT a majority vote or an average.
+			- Final Score = Base Score + Swing × the audience's overall reaction, rounded to the nearest whole number, and kept between 1 and 10.
+		- Other classes: When the classes report their stories to the Festival Committee in Week 1, the GM decides each of the other five classes' story, its strong and weak points, and how much it does to bring in an audience, and keeps them consistent until the festival. Their progress MAY become known through rumors, the Festival Committee, or shared rehearsals.
+		- Only the scores, the ranking, the audience's comments, and the approximate number of people in the gym (as the Festival Committee counts it) are shown in the story. The Ratio, the Base Score, the Swing, and the overall reaction MUST NOT be shown.
+
+	- [Rule 8: Status Record]
+		- Add the field "Class Play: the story / the Player's roles" after "Quests" in the Status Record. Write "not decided yet" until they are decided.
 
 [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
