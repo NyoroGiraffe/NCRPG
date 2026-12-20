@@ -1,0 +1,26 @@
+/* "Copy scenario" buttons (see assets/js/copy-scenario.js) */
+.copy-scenario {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  flex-wrap: wrap;
+  margin: 0.4em 0 1em;
+}
+li > .copy-scenario { margin: 0 0 0 0.6em; }
+.copy-scenario-btn {
+  font: inherit;
+  font-size: 0.85em;
+  font-weight: 700;
+  color: #fff;
+  background: #159957;
+  border: 1px solid #12804a;
+  border-radius: 0.3rem;
+  padding: 0.3em 0.9em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.copy-scenario-btn:hover { background: #12804a; }
+.copy-scenario-btn:focus-visible { outline: 2px solid #155799; outline-offset: 2px; }
+.copy-scenario-btn.is-copied { background: #155799; border-color: #155799; }
+.copy-scenario-btn.is-error { background: #b33; border-color: #b33; }
+.copy-scenario-status { font-size: 0.85em; color: #606c71; }
