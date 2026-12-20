@@ -18,7 +18,7 @@ Rather than choosing from predetermined options, the story unfolds in real time 
 <a id="scenario"></a>
 # **Scenarios**
 
-Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative Cultivation Role-Playing Game)” framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)—a new initiative derived from my GitHub project to build a dataset based on the novel [***"Experi-City Hanasaka"***](https://nyorogiraffe.github.io/Experi-City/)—along with aGuidance for Playing NCRPG.
+Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative Cultivation Role-Playing Game)” framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)—a new initiative derived from my GitHub project to build a dataset based on the novel [***"Experi-City Hanasaka"***](https://nyorogiraffe.github.io/Experi-City/)—along with a Guidance for Playing NCRPG.
 
 To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin. The **📋 Copy scenario** button next to each scenario copies the whole text (from “I would like to …” to the end of the system directives) in one click.
 
