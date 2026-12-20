@@ -45,6 +45,19 @@ These works are licensed under a Creative Commons Attribution 4.0 International 
 
 
 ---
+## **Future Extensions of the NCRPG Framework**
+
+Future versions of the NCRPG Framework may introduce:
+
+- multi-player sessions;
+- persistent worlds;
+- shared Narrative Cultivation across sessions;
+- richer Character state models;
+- Collective Intent Formation across larger populations;
+- integration with external game engines;
+- and other mechanisms supporting Narrative Cultivation Platforms.
+
+---
 ## **NCRPG Scenario Package Template for Creators**
 
 To get started with NCRPG, copy [**this template**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Template.html), paste it into a text file, fill in the required information, open the chat-based AI generator “New Chat,” paste it into the chat window as a “System Directive," and then begin.
