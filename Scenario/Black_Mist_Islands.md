@@ -8,7 +8,7 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.4
+- Template Version: 1.3
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -62,21 +62,16 @@ With that done, the following items are as described below.
 	- (5) The Seagull Trading Company expects results. Vera must send regular reports to the company, and if the company sees no progress, it may cut the money it gives the expedition. The crew must keep enough supplies, Mist Stones, and trust from the company to continue the journey.
 
 3.5 NPCs (Optional)
-- Character Definition;
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Vera, Female, 46, Captain of the Lark and leader of the expedition crew. A former navy officer. She makes all decisions for the crew as a group, such as where to sail, how to use supplies, where each member stands in a battle, and when to retreat. She fights with a sword. She is careful but quick to decide once she has heard enough.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Tomas, Male, 28, Scholar of old ruins from the Mainland, hired by the company. He reads old writings and keeps the Crew Log, an in-world record of the crew's members, weapons, skills, injuries, and supplies. He is not good at fighting, usually stays out of battles, and carries only a lantern, a walking stick, and many notebooks.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Guido, Male, 34, Boatswain of the Lark, in charge of the sailors and the ship's work. He fights with a long, heavy spear. He is cheerful, talks to everyone, and is often the first to rush forward.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Nagi, Female, 19, A young fighter from the fishing village on Lighthouse Isle who uses a fishing spear. She knows the currents and the mist of the sea better than anyone her age. She is not yet a member of the crew.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Io, Male, 52, A priest of the clan that guards the ruin on Sanctuary Isle. He fights with a bow and arrows used in the clan's ceremonies, and he is suspicious of the expedition. He is not yet a member of the crew.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Liz, Female, 31, A guard hired by a trading family on Market Isle. She fights with a sword. She works for money, but she always keeps her word. She is not yet a member of the crew.)
+- Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
-- Initial Observable Behavioral Frequencies and Deliberation Ratio;
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Vera, 3/10, 2/10, 9/10, 4/10, 2:3:5)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Tomas, 7/10, 8/10, 4/10, 3/10, 3:5:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Guido, 8/10, 5/10, 6/10, 7/10, 5:3:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Nagi, 6/10, 3/10, 5/10, 9/10, 6:2:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Io, 2/10, 1/10, 7/10, 2/10, 2:2:6)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Liz, 4/10, 6/10, 8/10, 6/10, 4:3:3)
+| Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vera | Female | 46 | 3/10 | 2/10 | 9/10 | 4/10 | 2:3:5 | Captain of the Lark and leader of the expedition crew. A former navy officer. She makes all decisions for the crew as a group, such as where to sail, how to use supplies, where each member stands in a battle, and when to retreat. She fights with a sword. She is careful but quick to decide once she has heard enough. |
+| Tomas | Male | 28 | 7/10 | 8/10 | 4/10 | 3/10 | 3:5:2 | Scholar of old ruins from the Mainland, hired by the company. He reads old writings and keeps the Crew Log, an in-world record of the crew's members, weapons, skills, injuries, and supplies. He is not good at fighting, usually stays out of battles, and carries only a lantern, a walking stick, and many notebooks. |
+| Guido | Male | 34 | 8/10 | 5/10 | 6/10 | 7/10 | 5:3:2 | Boatswain of the Lark, in charge of the sailors and the ship's work. He fights with a long, heavy spear. He is cheerful, talks to everyone, and is often the first to rush forward. |
+| Nagi | Female | 19 | 6/10 | 3/10 | 5/10 | 9/10 | 6:2:2 | A young fighter from the fishing village on Lighthouse Isle who uses a fishing spear. She knows the currents and the mist of the sea better than anyone her age. She is not yet a member of the crew. |
+| Io | Male | 52 | 2/10 | 1/10 | 7/10 | 2/10 | 2:2:6 | A priest of the clan that guards the ruin on Sanctuary Isle. He fights with a bow and arrows used in the clan's ceremonies, and he is suspicious of the expedition. He is not yet a member of the crew. |
+| Liz | Female | 31 | 4/10 | 6/10 | 8/10 | 6/10 | 4:3:3 | A guard hired by a trading family on Market Isle. She fights with a sword. She works for money, but she always keeps her word. She is not yet a member of the crew. |
 
 3.6 Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules:

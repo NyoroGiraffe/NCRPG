@@ -8,7 +8,7 @@ tags:
 ---
 # School Festival
 
-- Template Version: 1.4
+- Template Version: 1.3
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -52,23 +52,17 @@ With that done, the following items are as described below.
 	- (3) Some students at the school, including Warabi's group, occasionally get into fights with students from other schools. There are rumors that students from another school plan to come to the School Festival. Some teachers think the festival should be closed to the public to keep it safe, but that would mean junior high school students and their families could not come either.
 
 3.5 NPCs (Optional)
-- Character Definition;
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Warabi, Female, 17, Leader of a group involved in violent incidents. Warabi is in Class 3-B, a different class from the Player and Arare.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Arare, Female, 15, Classmate of the Player in Class 1-A. She is Class 1-A's member of the Festival Committee. She reports her class's decisions to the committee and brings the committee's decisions back to the class.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Sansho, Male, 50, School principal.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Shoga, Male, 38, Homeroom teacher of Class 1-A and a member of the Festival Committee. He tries to listen to everyone's opinion.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Zemmai, Male, 15, Classmate of the Player in Class 1-A. He often spends time with Warabi, who treats him like a younger brother.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Monaca, Female, 15, Classmate of the Player in Class 1-A. She is clever and often comments on other people's ideas, but she rarely does things herself.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Kinako, Female, 17, Student council president in Class 3-A. She chairs the Festival Committee and works to keep the festival on schedule.)
+- Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
-- Initial Observable Behavioral Frequencies and Deliberation Ratio;
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Warabi, 2/10, 8/10, 9/10, 9/10, 5:3:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Arare, 10/10, 3/10, 1/10, 9/10, 3:5:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Sansho, 1/10, 2/10, 3/10, 3/10, 2:3:5)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Shoga, 8/10, 5/10, 3/10, 2/10, 1:7:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Zemmai, 7/10, 4/10, 4/10, 7/10, 7:2:1)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Monaca, 3/10, 8/10, 2/10, 3/10, 3:2:5)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Kinako, 6/10, 4/10, 8/10, 4/10, 4:4:2)
+| Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Warabi | Female | 17 | 2/10 | 8/10 | 9/10 | 9/10 | 5:3:2 | Leader of a group involved in violent incidents. Warabi is in Class 3-B, a different class from the Player and Arare. |
+| Arare | Female | 15 | 10/10 | 3/10 | 1/10 | 9/10 | 3:5:2 | Classmate of the Player in Class 1-A. She is Class 1-A's member of the Festival Committee. She reports her class's decisions to the committee and brings the committee's decisions back to the class. |
+| Sansho | Male | 50 | 1/10 | 2/10 | 3/10 | 3/10 | 2:3:5 | School principal. |
+| Shoga | Male | 38 | 8/10 | 5/10 | 3/10 | 2/10 | 1:7:2 | Homeroom teacher of Class 1-A and a member of the Festival Committee. He tries to listen to everyone's opinion. |
+| Zemmai | Male | 15 | 7/10 | 4/10 | 4/10 | 7/10 | 7:2:1 | Classmate of the Player in Class 1-A. He often spends time with Warabi, who treats him like a younger brother. |
+| Monaca | Female | 15 | 3/10 | 8/10 | 2/10 | 3/10 | 3:2:5 | Classmate of the Player in Class 1-A. She is clever and often comments on other people's ideas, but she rarely does things herself. |
+| Kinako | Female | 17 | 6/10 | 4/10 | 8/10 | 4/10 | 4:4:2 | Student council president in Class 3-A. She chairs the Festival Committee and works to keep the festival on schedule. |
 
 3.6 Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules:

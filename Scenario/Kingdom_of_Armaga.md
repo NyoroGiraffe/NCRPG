@@ -8,7 +8,7 @@ tags:
 ---
 # I Work in the Kingdom of Armaga
 
-- Template Version: 1.4
+- Template Version: 1.3
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -67,25 +67,18 @@ With that done, the following items are as described below.
 	- (3) Even if the plan is approved by the executive board, if Blue Tiger—a competitor of Black Rabbit based in Orios—continues to expand its operations in Armaga, Black Rabbit will not be able to achieve the expected increase in revenue. Therefore, the Armaga branch must, within 30 days of receiving approval from the executive board, identify factors that can undermine Blue Tiger’s competitiveness in Armaga and determine strategies to continuously curb its growth.
 
 3.5 NPCs (Optional)
-- Character Definition;
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Roberta, Female, 40, Head of the Mikonos Office at Black Rabbit’s Armaga branch; the Player’s new supervisor. A citizen of Armaga who also speaks Lionoa. Roberta has a map of the Kingdom of Armaga, which she will give to the Player. Roberta's older brother, Roberto, is a soldier in the Armaga military and is stationed at the Armaga military base in Tukatos.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Golio, Male, 45, Division head at the Lionoa headquarters, which oversees operations in the countries of Armaga and Imitari. He is Paulo's supervisor and the Player’s former supervisor at the headquarters, and sent the Player to Armaga.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Yuki, Female, 35, An employee of Blue Tiger, a competitor of Black Rabbit, who was sent from their headquarters in Orios to their Amaski office to expand their business in Armaga. A citizen of Orios who also speaks Lionoa and Armaga.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Paulo, Male, 50, Head of the Armaga branch of Black Rabbit in Amaski, and he is Roberta and Jack's supervisor. Until about five years ago, Paulo worked at Black Rabbit's office in Imitari. A citizen of Armaga who also speaks Lionoa and Imitari.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Jack, Male, 38, Head of the Tukatos Office at Black Rabbit’s Armaga branch. A citizen of Armaga who also speaks Lionoa and Orios.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Marco, Male, 58, Executive Director of the Mikonos Machine Parts Makers' Association, which has about 40 member companies. He works to protect the business of the member companies. He has records of the members' exports for many years and knows when the large buyers in Lionoa began to order less. He is writing a report on the fall in exports for the association's general meeting next month and wants transport data from shipping companies.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Clara, Female, 46, Section Chief of the Flood Recovery Office in Armaga's Ministry of Land. She is in charge of repairing levees, bridges, and water gates before the next rainy season. She has the list of recovery projects that will be opened to companies from next month, and she takes part in the discussion about how to treat foreign companies in projects that matter for the nation's safety. Her office will hold a meeting for transport companies in Amaski next week.)
-	- (Name, Gender, Age, Social Role / Effect on Others) = (Helena, Female, 48, A major in the Armaga military and head of supply at the Tukatos base. She is in charge of raising the base's stores of fuel, food, medicine, spare parts, and building materials to target levels within six months. She knows the base's coming purchase plans and the conditions it sets for companies, such as security checks and strict delivery dates. Her office has started to accept registrations from new transport companies.)
+- Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
-- Initial Observable Behavioral Frequencies and Deliberation Ratio;
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Roberta, 6/10, 9/10, 7/10, 4/10, 2:6:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Golio, 2/10, 3/10, 5/10, 5/10, 4:3:3)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Yuki, 1/10, 2/10, 9/10, 9/10, 6:2:2)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Paulo, 2/10, 4/10, 8/10, 2/10, 2:3:5)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Jack, 10/10, 2/10, 2/10, 8/10, 5:4:1)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Marco, 5/10, 6/10, 7/10, 3/10, 2:5:3)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Clara, 3/10, 8/10, 8/10, 2/10, 1:6:3)
-	- (Name, Positive Response, Self-Disclosure, Follow-Through, Risk Acceptance, Deliberation Ratio) = (Helena, 2/10, 2/10, 9/10, 3/10, 1:6:3)
+| Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Roberta | Female | 40 | 6/10 | 9/10 | 7/10 | 4/10 | 2:6:2 | Head of the Mikonos Office at Black Rabbit’s Armaga branch; the Player’s new supervisor. A citizen of Armaga who also speaks Lionoa. Roberta has a map of the Kingdom of Armaga, which she will give to the Player. Roberta's older brother, Roberto, is a soldier in the Armaga military and is stationed at the Armaga military base in Tukatos. |
+| Golio | Male | 45 | 2/10 | 3/10 | 5/10 | 5/10 | 4:3:3 | Division head at the Lionoa headquarters, which oversees operations in the countries of Armaga and Imitari. He is Paulo's supervisor and the Player’s former supervisor at the headquarters, and sent the Player to Armaga. |
+| Yuki | Female | 35 | 1/10 | 2/10 | 9/10 | 9/10 | 6:2:2 | An employee of Blue Tiger, a competitor of Black Rabbit, who was sent from their headquarters in Orios to their Amaski office to expand their business in Armaga. A citizen of Orios who also speaks Lionoa and Armaga. |
+| Paulo | Male | 50 | 2/10 | 4/10 | 8/10 | 2/10 | 2:3:5 | Head of the Armaga branch of Black Rabbit in Amaski, and he is Roberta and Jack's supervisor. Until about five years ago, Paulo worked at Black Rabbit's office in Imitari. A citizen of Armaga who also speaks Lionoa and Imitari. |
+| Jack | Male | 38 | 10/10 | 2/10 | 2/10 | 8/10 | 5:4:1 | Head of the Tukatos Office at Black Rabbit’s Armaga branch. A citizen of Armaga who also speaks Lionoa and Orios. |
+| Marco | Male | 58 | 5/10 | 6/10 | 7/10 | 3/10 | 2:5:3 | Executive Director of the Mikonos Machine Parts Makers' Association, which has about 40 member companies. He works to protect the business of the member companies. He has records of the members' exports for many years and knows when the large buyers in Lionoa began to order less. He is writing a report on the fall in exports for the association's general meeting next month and wants transport data from shipping companies. |
+| Clara | Female | 46 | 3/10 | 8/10 | 8/10 | 2/10 | 1:6:3 | Section Chief of the Flood Recovery Office in Armaga's Ministry of Land. She is in charge of repairing levees, bridges, and water gates before the next rainy season. She has the list of recovery projects that will be opened to companies from next month, and she takes part in the discussion about how to treat foreign companies in projects that matter for the nation's safety. Her office will hold a meeting for transport companies in Amaski next week. |
+| Helena | Female | 48 | 2/10 | 2/10 | 9/10 | 3/10 | 1:6:3 | A major in the Armaga military and head of supply at the Tukatos base. She is in charge of raising the base's stores of fuel, food, medicine, spare parts, and building materials to target levels within six months. She knows the base's coming purchase plans and the conditions it sets for companies, such as security checks and strict delivery dates. Her office has started to accept registrations from new transport companies. |
 
 3.6 Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules:
