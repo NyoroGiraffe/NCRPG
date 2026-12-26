@@ -8,7 +8,7 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.7
+- Template Version: 1.8
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -374,6 +374,7 @@ S6. Scenario-Specific Rules (Optional)
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
 - Status Record (Framework 7.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
+- People (a field of the Status Record): an NPC's tendencies MAY change little by little through experiences in the story, differently toward each person. Record here the important events behind such changes, good or bad, at most one short line per person: only facts the Player's character saw or heard, never feelings, guesses, judgments, or numbers. Rewrite a person's line when something important happens again; otherwise carry it over unchanged. Take these events into account when deciding how the NPC acts now, and show the change only through behavior.
 
 ```
 [Status]
@@ -384,5 +385,6 @@ Condition: exactly one of Fresh, Tired, or Exhausted / Injuries: none, or what t
 Equipment: items with their Levels
 Belongings: the three personal items first, then others
 Experience: Task Kinds with a count of 1 or more
+People: name – the important event (one short line per person)
 Quests: one line per active Quest
 ```
