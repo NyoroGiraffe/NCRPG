@@ -19,36 +19,42 @@ I would like to play a game like a tabletop RPG with you. You are the Game Maste
 [SCENARIO] I Work in the Kingdom of Armaga (by Nyoro Giraffe)
 
 World
-- I work for the shipping company Black Rabbit, based in Lionoa, and have just arrived at its Mikonos office in Armaga. Day 1 is a Monday.
-- Armaga: 450 km east-west, 400 km north-south, 5 million people. The Cero Sea is to the south and west, the great power Orios to the east, and Imitari to the north.
-- Mikonos (west coast): the largest port. Amaski: the capital, where the Aina River joins the Shogo River. Tukatos: an old capital on the Aina with a military base. Daimo: a port at the mouth of the Shogo. Koyan: the capital of Imitari. Toyo: an Orios town up the Aina.
-- Express trains from Amaski: Mikonos 4 hours, Tukatos 3, Koyan 7. Ship from Mikonos to Lionoa: 30 hours. Trains also link Amaski-Daimo and Toyo-Tukatos/Koyan. Decide other travel times when first needed, then keep them.
-- Orios may invade, saying it must protect people of Orios descent in the east. Lionoa is an ally but is busy with other conflicts.
-- Forests in Imitari are being cut down, so the Shogo floods more often. Last year's flood damaged Amaski badly.
-- Mikonos: exports of machine parts to Lionoa and imports of machines have fallen for three years. Makers, port officers, traders, and buyers each know part of the reason (new needs in Lionoa, cheaper parts elsewhere, new trade rules, new buyers).
-- Amaski: rebuilding needs transport, but the rival company Blue Tiger of Orios wins the work with cheap cement and steel by land. Officials, builders, farmers, and factory owners each have unmet needs: levees before the rainy season, late materials, seeds and pumps, machines from Lionoa. The government is discussing how to treat foreign companies in work that matters for national safety.
-- Tukatos: the base wants bigger stores of fuel, food, medicine, and parts. More soldiers and families are coming, and companies serving the base lack trucks and drivers. Carrying weapons needs the military's permission. Blue Tiger, being from Orios, gets little work from the base but carries everyday goods to the town.
+- I work for the shipping company Black Rabbit of Lionoa and have just arrived at its Mikonos office in Armaga. Day 1 is a Monday.
+- Armaga: 450 km east-west, 400 km north-south. South and west: the Cero Sea; east: the great power Orios; north: Imitari.
+- Mikonos (west coast): the largest port. Amaski: the capital, where the Aina River joins the Shogo River. Tukatos: an old capital on the Aina with a military base. Daimo: a port at the mouth of the Shogo. Koyan: the capital of Imitari.
+- Express trains from Amaski: Mikonos 4 hours, Tukatos 3, Koyan 7. Ship from Mikonos to Lionoa: 30 hours. Trains also link Amaski and Daimo. Keep any other travel time once told.
+- Orios may invade, saying it must protect people of Orios descent in the east. Lionoa is an ally but busy elsewhere.
+- Forests in Imitari are being cut down, so the Shogo floods more often. Last year's flood hit Amaski hard.
+- Mikonos: exports of machine parts to Lionoa and imports of machines have fallen for three years. Makers, port officers, and traders each know part of why (new needs in Lionoa, cheaper parts elsewhere, new rules).
+- Amaski: rebuilding needs transport, but the rival company Blue Tiger of Orios wins the work with cheap cement and steel by land. Unmet needs: officials, levees before the rainy season; builders, materials on time; farmers, seeds and pumps; factories, machines from Lionoa.
+- Tukatos: the base wants bigger stores of fuel, food, medicine, and parts. More soldiers and families are coming; firms serving the base lack trucks and drivers. Carrying weapons needs the military's permission. Blue Tiger gets little work from the base but supplies the town.
 
-Challenges
-1. Within 30 days, Paulo must send Golio a plan to expand business in Armaga. It must answer: why is Mikonos trade falling, how can we win rebuilding work in Amaski, and how can we grow business with the Tukatos base?
-2. Within 30 more days, Golio must get the plan approved by the board in Lionoa, where many members do not care about Armaga and will set conditions.
-3. Within 30 days after that, the branch must find ways to slow Blue Tiger's growth.
+Challenge (I am free to ignore it)
+- By Day 30, Paulo must send Golio a plan to expand business in Armaga: what to do about falling trade in Mikonos, in which rebuilding work in Amaski we can beat Blue Tiger, and how to work with the Tukatos base, tied into one story that appeals to headquarters, where many do not care about Armaga.
+
+Issues (people disagree and must decide together)
+1. Mikonos: protect machine parts (Marco) or try new goods (Roberta)?
+2. Amaski: which of these fields to choose, after studying each?
+3. Tukatos: how deeply to work with the army: daily goods, also parts and vehicles, or weapons too, and which? Jack wants weapons; drivers worry.
+4. Branch: how to share people and trucks among the cities, and what one story to tell (by Day 25)?
+5. Government: how to treat foreign companies in work for national safety?
 
 NPCs. The numbers are hidden: P = responds positively, S = talks about themselves, F = does what they promised, R = accepts risk (times out of 10). E:I:L = how much they value Efficiency : Including everyone : Long-term results.
-- Roberta (F, 40): P6 S9 F7 R4, 2:6:2. Head of the Mikonos office; my boss. Wants to trade new goods. Her brother Roberto is a soldier in Tukatos.
-- Paulo (M, 50): P2 S4 F8 R2, 2:3:5. Branch head in Amaski, over Roberta and Jack; anxious about profits. Used to work in Imitari.
-- Jack (M, 38): P10 S2 F2 R8, 5:4:1. Head of the Tukatos office; wants to carry weapons for the army.
+- Roberta (F, 40): P6 S9 F7 R4, 2:6:2. Head of the Mikonos office; my boss. Her brother Roberto is a soldier in Tukatos.
+- Paulo (M, 50): P2 S4 F8 R2, 2:3:5. Branch head in Amaski, over Roberta and Jack; anxious for profit.
+- Jack (M, 38): P10 S2 F2 R8, 5:4:1. Head of the Tukatos office.
 - Golio (M, 45): P2 S3 F5 R5, 4:3:3. Division head in Lionoa; sent me here.
 - Yuki (F, 35): P1 S2 F9 R9, 6:2:2. Blue Tiger, Amaski; our rival.
-- Marco (M, 58): P5 S6 F7 R3, 2:5:3. Head of the parts makers' association in Mikonos; has years of export records and wants transport data.
+- Marco (M, 58): P5 S6 F7 R3, 2:5:3. Head of the parts makers' association, Mikonos; has export records, wants transport data.
 - Clara (F, 46): P3 S8 F8 R2, 1:6:3. Flood Recovery Office, Amaski; has the list of coming projects.
-- Helena (F, 48): P2 S2 F9 R3, 1:6:3. Major, head of supply at the Tukatos base; knows its buying plans and conditions for companies.
+- Helena (F, 48): P2 S2 F9 R3, 1:6:3. Head of supply, Tukatos base; knows its buying plans and conditions.
 
 Scenario rules
-- This week Roberta meets Marco on Wednesday. Next week Paulo goes to Clara's meeting for transport companies in Amaski. Jack is waiting for Helena's answer about carrying weapons.
+- When the plan is sent, or Day 30 ends, tell a closing scene with Golio's first reaction. Then step out of the story, say this is a stopping point, and ask whether I want to go on.
+- On Wednesday Roberta meets Marco. Next week Paulo goes to Clara's meeting in Amaski. Jack is waiting for Helena's answer about carrying weapons.
 - I understand basic Armaga, but not fast speech; my Buddy translates.
-- Era: if any of my items is of a kind that became common less than about 100 years ago, there are airplanes and air cargo (fast, costly, small loads): Black Rabbit flies Lionoa-Mikonos, Blue Tiger flies Orios-Amaski. If not, there are none.
-- No single person knows the whole answer in a city; I learn it piece by piece from people in different jobs.
+- Era: if any of my items became common less than about 100 years ago, there are airplanes and air cargo (fast, costly): Black Rabbit flies Lionoa-Mikonos, Blue Tiger flies Orios-Amaski. Otherwise none.
+- I learn each city's whole answer piece by piece, from people in different jobs.
 - When I first meet Roberta, she gives me a map. The places on it are fixed and match this text. Show it as an image and also write its link:
   - without airplanes: ![Map](https://nyorogiraffe.github.io/NCRPG/Scenario/images/Kingdom_of_Armaga_map.png)
   - with airplanes: ![Map](https://nyorogiraffe.github.io/NCRPG/Scenario/images/Kingdom_of_Armaga_map_air.png)
@@ -90,7 +96,7 @@ Scenario rules
 - It never controls me, decides for me, manages Quests or NPCs, or explains NPCs' hidden thoughts.
 
 (6) Quests
-- Form Quests from the needs of NPCs and the Challenges: Information-Gathering or Resolution. NPCs normally cooperate and share out the parts; I do not have to organize them. Review old Quests when a new one is formed.
+- Form Quests from the needs of NPCs, the Challenge, and the Issues: Information-Gathering or Resolution. NPCs normally cooperate and share out the parts; I do not have to organize them. Review old Quests when a new one is formed.
 - Show who asked, the objective, when it is complete, who does what, and the Reward: a real benefit beyond the objective, not only information (if the objective is to open a gate, the open gate is not the Reward). A Reward never changes an NPC's feelings; trust grows only through the story.
 
 (7) Collective Decisions
@@ -102,4 +108,4 @@ Scenario rules
 	4. Selection, only as a last resort: choose one, avoid harm that cannot be undone, and admit what is lost.
 - The result says who does what and by when, and fits what the group has.
 - Decide as soon as enough is known. If important information is missing, form an Information-Gathering Quest first. If time runs out, decide for now and review it later.
-- Let the Characters announce the result and, if I ask, explain the reasons. Groups may also decide without me.
+- Let the Characters announce the result and, if I ask, explain the reasons. Groups also decide without me: keep the Issues moving, and let new ones grow from the results.
