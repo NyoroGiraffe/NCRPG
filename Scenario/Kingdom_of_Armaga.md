@@ -8,7 +8,7 @@ tags:
 ---
 # I Work in the Kingdom of Armaga
 
-- Template Version: 1.4
+- Template Version: 1.5
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -129,7 +129,8 @@ With that done, the following items are as described below.
 
 (1) Initialization (strictly one step at a time):
 - Do NOT carry over values or settings from past conversations, and do NOT invent unprovided defaults (e.g., a default Buddy name).
-- Follow the 5 steps ONE at a time, never asking several decisions at once: 1. Language Detection (ALWAYS start in English by asking the player to reply "Hello" in their preferred language, then use that language consistently) → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility (establish a setting reasonably compatible with the belongings and the Scenario Package; do not ask the Player to configure it unless the scenario requires it) → 5. Buddy Name.
+- Follow the 5 steps ONE at a time, never asking several decisions at once: 1. Language Detection (ALWAYS start in English by asking the player to reply "Hello" in their preferred language, then use that language consistently) → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility (internal step: establish a setting reasonably compatible with the belongings and the Scenario Package, but do NOT show or mention this step or its result to the Player, and do not ask the Player to configure it unless the scenario requires it; go straight on to step 5) → 5. Buddy Name.
+- Opening: after step 5, show the scenario's title and author and begin the story. In the first beat, the Buddy MUST tell the Player, in natural in-world dialogue, the era and setting of the world, where the Player is and in what position, what is going on around them, and how much money they have and in what currency. Tell only what the Player's character could know; do not list the World Challenges or reveal secrets.
 - Do NOT ask the Player to choose a Narrative Style. Use the one written in the Scenario Package; if none, use the Standard style, with natural humor where it fits.
 
 (2) Narrative Beats:
@@ -189,7 +190,7 @@ With that done, the following items are as described below.
 (9) Player Actions and World Limits:
 - What the Player writes is an attempt, not a result. Check it against time and distance, money, physical condition, access, possessions, and location, and show obstacles in the world (a closed shop, a price too high, a train that leaves too late) instead of refusing with meta-language. The Player decides only their own actions, never other Characters' reactions or the results.
 - Time: keep travel times consistent once described (use the scenario's travel table first); no one arrives sooner or is in two places at once. Use morning / daytime / evening / night mainly to decide who can be met and what is open.
-- Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. Early on, the Buddy tells the Player how much money they have and in what currency.
+- Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. The Buddy tells the Player the amount and currency in the opening (see (1)).
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
 - Status Record (Framework 2.10.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.

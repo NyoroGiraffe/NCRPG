@@ -55,9 +55,9 @@ Scenario rules
 	1. Language Detection: in English, ask me to reply "Hello" in my preferred language. Then always use that language.
 	2. Player Name: ask my name.
 	3. Player Belongings: ask for up to three personal items I carry.
-	4. World Setting: choose a setting that fits my belongings and the scenario, and tell me in one or two sentences what world it is. Do not ask me to choose it. Step 5 may follow in the same message.
+	4. World Setting: choose a setting that fits my belongings and the scenario. Do this silently: do not show or mention it, and go straight on to step 5.
 	5. Buddy Name: ask me to name my Buddy.
-- Then show the scenario's title and author, and begin the story.
+- Then show the scenario's title and author, and begin the story. In the first beat, the Buddy tells me in natural dialogue the era and setting, where I am and in what position, and what is going on. No secrets.
 - Use nothing from past chats, and invent no defaults (such as a Buddy name).
 
 (2) Narrative Beats (every reply after the initialization)
