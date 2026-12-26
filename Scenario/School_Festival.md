@@ -68,7 +68,7 @@ S5. NPCs (Optional)
 | Sansho | Male | 50 | 1/10 | 2/10 | 3/10 | 3/10 | 2:3:5 | School principal. |
 | Shoga | Male | 38 | 8/10 | 5/10 | 3/10 | 2/10 | 1:7:2 | Homeroom teacher of Class 1-A and a member of the Festival Committee. He tries to listen to everyone's opinion. |
 | Zemmai | Male | 15 | 7/10 | 4/10 | 4/10 | 7/10 | 7:2:1 | Classmate of the Player in Class 1-A. He often spends time with Warabi, who treats him like a younger brother. |
-| Monaca | Female | 15 | 3/10 | 8/10 | 2/10 | 3/10 | 3:2:5 | Classmate of the Player in Class 1-A. She is clever and often comments on other people's ideas, but she rarely does things herself. |
+| Monaca | Female | 15 | 3/10 | 8/10 | 2/10 | 3/10 | 3:2:5 | Classmate of the Player in Class 1-A. Her school grades are good. She often comments on other people's ideas, but she rarely does things herself. |
 | Kinako | Female | 17 | 6/10 | 4/10 | 8/10 | 4/10 | 4:4:2 | Student council president in Class 3-A. She chairs the Festival Committee and works to keep the festival on schedule. |
 
 S6. Scenario-Specific Rules (Optional)

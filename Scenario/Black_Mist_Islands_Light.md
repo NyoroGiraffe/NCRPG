@@ -36,9 +36,9 @@ Challenges
 NPCs. The numbers are hidden: P = responds positively, S = talks about themselves, F = does what they promised, R = accepts risk (times out of 10). E:I:L = how much they value Efficiency : Including everyone : Long-term results.
 - Vera (F, 46): P3 S2 F9 R4, 2:3:5. Captain, sword. Decides for the crew.
 - Tomas (M, 28): P7 S8 F4 R3, 3:5:2. Scholar; keeps the log, doesn't fight.
-- Guido (M, 34): P8 S5 F6 R7, 5:3:2. Boatswain, spear; cheerful, rushes in.
+- Guido (M, 34): P8 S5 F6 R7, 5:3:2. Boatswain, spear; talks to everyone, rushes in.
 - Nagi (F, 19): P6 S3 F5 R9, 6:2:2. Lighthouse Isle, spear; knows the sea.
-- Io (M, 52): P2 S1 F7 R2, 2:2:6. Sanctuary Isle priest, bow; suspicious.
+- Io (M, 52): P2 S1 F7 R2, 2:2:6. Sanctuary Isle priest, bow; has voiced doubts about the expedition several times.
 - Liz (F, 31): P4 S6 F8 R6, 4:3:3. Market Isle guard, sword; keeps her word.
 Nagi, Io, and Liz may join later if their island makes progress, they trust us, and they have a reason. Each decides alone. The crew can have up to eight members besides me.
 

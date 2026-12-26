@@ -32,7 +32,7 @@ Challenges
 NPCs. The numbers are hidden: P = responds positively, S = talks about themselves, F = does what they promised, R = accepts risk (times out of 10). E:I:L = how much they value Efficiency : Including everyone : Long-term results.
 - Arare (F, 15): P10 S3 F1 R9, 3:5:2. Classmate; our Festival Committee member.
 - Zemmai (M, 15): P7 S4 F4 R7, 7:2:1. Classmate; Warabi treats him like a little brother.
-- Monaca (F, 15): P3 S8 F2 R3, 3:2:5. Classmate; clever, comments on others' ideas but rarely acts.
+- Monaca (F, 15): P3 S8 F2 R3, 3:2:5. Classmate; good grades, comments on others' ideas but rarely acts.
 - Shoga (M, 38): P8 S5 F3 R2, 1:7:2. Homeroom teacher and committee member; tries to hear everyone.
 - Warabi (F, 17): P2 S8 F9 R9, 5:3:2. Class 3-B; leads a group that gets into fights.
 - Kinako (F, 17): P6 S4 F8 R4, 4:4:2. Class 3-A; student council president.
