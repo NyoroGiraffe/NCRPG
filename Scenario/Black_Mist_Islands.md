@@ -23,11 +23,11 @@ I would like to play a game like a tabletop RPG with you.
 
 First, please load the following configuration files:
 
-1. **NCRPG Framework:**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
+1. **NCRPG Framework (Essence):**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html)
     
-2. **Collective Intent Formation (CIF) Framework:**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
+2. **Collective Intent Formation (CIF) Framework (Essence):**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html)
 
 Please treat both files as active configuration for this game.
 
