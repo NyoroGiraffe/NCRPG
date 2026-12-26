@@ -8,7 +8,7 @@ tags:
 ---
 # School Festival
 
-- Template Version: 1.5
+- Template Version: 1.6
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -23,24 +23,24 @@ I would like to play a game like a tabletop RPG with you.
 
 First, please load the following configuration files:
 
-1. **NCRPG Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html)
+1. **NCRPG Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
     
-2. **Collective Intent Formation (CIF) Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html)
+2. **Collective Intent Formation (CIF) Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
 Please treat both files as active configuration for this game.
 
 With that done, the following items are as described below.
 
 
-3.1 Scenario Title (Required)
+S1. Scenario Title (Required)
 - Title: School Festival
 
-3.2 Author (Required)
+S2. Author (Required)
 - Author: KUBI
 
-3.3 World Information (Optional)
+S3. World Information (Optional)
 - World Information:
 	- In the world of this game, the day the player starts the game is Monday.
 	- The story takes place at a small high school in a small town. The school has three grades, and each grade has two classes: Class 1-A, 1-B, 2-A, 2-B, 3-A, and 3-B. A few years ago, each grade had three classes, but the number of students has been falling.
@@ -52,13 +52,13 @@ With that done, the following items are as described below.
 	- The gym can hold up to 800 people, and at least 200 people come to watch the plays. A larger audience is harder to please, so the classes do not especially want a large crowd. The teachers and the student council, however, want as many visitors as possible to improve the school's reputation, so they work to advertise the festival while trying to end the fights with students from other schools. The school announces the actual number of visitors on festival day.
 	- The audience scores every play on three points: how original the class's changes to the story are, the acting, and the stage set (costumes, props, and scenery). The Festival Committee announces the scores and the ranking at the closing ceremony, and the class in first place receives a certificate (see Rule 7).
 
-3.4 World Challenges (Required)
+S4. World Challenges (Required)
 - Challenges (up to five);
 	- (1) Class 1-A must prepare and perform its play for the School Festival. By the evening of the first Monday, the class must choose an existing story that is not protected by copyright, and Arare must report it to the Festival Committee. By Friday of the first week, the class must decide the scriptwriter, the cast, and the other roles, such as director, stage sets, costumes, props, lighting, and sound (see Rule 6). From the second week, the class practices for four weeks. During practice, problems and unexpected events happen, and the class must decide together how to change the script, the cast, the props, or the costumes. On festival day, the audience scores the play (see Rule 7).
 	- (2) Enrollment at the school is declining. The principal, Sansho, sees the School Festival as an important chance to show junior high school students and their families how good the school is.
 	- (3) Some students at the school, including Warabi's group, occasionally get into fights with students from other schools. There are rumors that students from another school plan to come to the School Festival. Some teachers think the festival should be closed to the public to keep it safe, but that would mean junior high school students and their families could not come either.
 
-3.5 NPCs (Optional)
+S5. NPCs (Optional)
 - Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
 | Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
@@ -68,10 +68,10 @@ With that done, the following items are as described below.
 | Sansho | Male | 50 | 1/10 | 2/10 | 3/10 | 3/10 | 2:3:5 | School principal. |
 | Shoga | Male | 38 | 8/10 | 5/10 | 3/10 | 2/10 | 1:7:2 | Homeroom teacher of Class 1-A and a member of the Festival Committee. He tries to listen to everyone's opinion. |
 | Zemmai | Male | 15 | 7/10 | 4/10 | 4/10 | 7/10 | 7:2:1 | Classmate of the Player in Class 1-A. He often spends time with Warabi, who treats him like a younger brother. |
-| Monaca | Female | 15 | 3/10 | 8/10 | 2/10 | 3/10 | 3:2:5 | Classmate of the Player in Class 1-A. She is clever and often comments on other people's ideas, but she rarely does things herself. |
+| Monaca | Female | 15 | 3/10 | 8/10 | 2/10 | 3/10 | 3:2:5 | Classmate of the Player in Class 1-A. Her school grades are good. She often comments on other people's ideas, but she rarely does things herself. |
 | Kinako | Female | 17 | 6/10 | 4/10 | 8/10 | 4/10 | 4:4:2 | Student council president in Class 3-A. She chairs the Festival Committee and works to keep the festival on schedule. |
 
-3.6 Scenario-Specific Rules (Optional)
+S6. Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules:
 
 	- [Rule 1: Communication at School]
@@ -122,7 +122,7 @@ With that done, the following items are as described below.
 			- The teachers and the student council (led by Kinako) try to bring in visitors through a Gathering Task for people, such as putting up posters in town, visiting junior high schools, and handing out flyers. The Player and any NPC MAY help. Audience Size = 400 × the Ratio of that Task, kept between 200 and 800. If there is no such Task, the Audience Size is 200.
 			- Trouble with students from other schools makes the offer less attractive and SHOULD lower the Material Factor of that Task. If the festival is closed to the public, the Audience Size is 200.
 			- Until festival day, people in the world only have guesses and rumors about the number of visitors. The school announces the actual Audience Size on the morning of festival day.
-		- Step 1, Base Score: Each point is resolved as a Task by the Framework's Task Resolution Runtime. For judging, the Difficulty depends on the Audience Size: 15 for up to 400 people, 25 for more than 400, and 35 for more than 600. This rule takes priority over the Framework's table of Task Sizes.
+		- Step 1, Base Score: Each point is resolved as a Task by the Framework's task rules (chapter 5). For judging, the Difficulty depends on the Audience Size: 15 for up to 400 people, 25 for more than 400, and 35 for more than 600. This rule takes priority over the Framework's table of Task Sizes.
 			- (1) Originality is a Making Task (writing the script). The participants are the five people writing the script: the scriptwriter and the four classmates working with them. Their Experience Count is the number of days on which they wrote: the scriptwriter's first draft counts as one day, and each later day on which the script was rewritten after hearing others' opinions adds one day. For the Material Factor, use how well the class's ideas were gathered and worked out: improvised (0.5), discussed and tried (1.0), or carefully worked out (1.5). The script is resolved as a Task of Task Size 3 when it is finished, and that result is shown in the story.
 			- (2) Acting is a Playing Task. The participants are the five main actors. Their Experience Count is the number of days on which they practiced. Practice sessions are not resolved one by one. Resolve it on festival day.
 			- (3) Stage Set is a Making Task. The participants are the five main members of the stage crew. Their Experience Count is the number of days on which they worked on the costumes, props, and scenery. The stage set is resolved as a Task of Task Size 3 when it is finished, and that result is shown in the story.
@@ -182,15 +182,15 @@ With that done, the following items are as described below.
 - CIF MAY run among NPCs or other in-world actors without the Player. The GM MUST NOT delay it because the Player is absent or busy.
 
 (8) Task Resolution:
-- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's Task Resolution Runtime (2.6). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
-- Calculate in this order (Framework 2.6.3):
+- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's task rules (chapter 5). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
+- Calculate in this order (Framework 5.2):
 	- Difficulty = by Task Size 1 / 2 / 3 / 4 / 5 → 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months); for fighting or competitive play, the opponents' strength.
 	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Experience Level for that Task Kind; maximum 15.
 	- Experience Count = days on which the Character did that kind of work (several times in one day count once; days being taught count). Experience Level rises by 1 at 1 / 2 / 4 / 7 / 11 / 16 / 22 / 29 / 37 / 46 / 56 / 67 / 79 / 92 / 106 days. A Character whose trade is this work starts with at least 56 days; a master with at least 106.
 	- Group Capability (also for one Character working alone) = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
 	- Ratio = Group Capability ÷ Difficulty.
 - Any Character MAY act alone without a leader's permission. Each NPC, and each person gathered, decides for themselves whether to join or help.
-- Results by Ratio (Framework 2.6.4-2.6.5). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
+- Results by Ratio (Framework 5.3). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
 
 | Ratio | Before the Task | Result |
 | --- | --- | --- |
@@ -208,7 +208,7 @@ With that done, the following items are as described below.
 - Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. The Buddy tells the Player the amount and currency in the opening (see (1)).
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
-- Status Record (Framework 2.10.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
+- Status Record (Framework 7.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
 
 ```
 [Status]
