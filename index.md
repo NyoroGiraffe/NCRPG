@@ -20,7 +20,12 @@ Rather than choosing from predetermined options, the story unfolds in real time 
 
 Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative Cultivation Role-Playing Game)” framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)—a new initiative derived from my GitHub project to build a dataset based on the novel [***"Experi-City Hanasaka"***](https://nyorogiraffe.github.io/Experi-City/)—along with a Guidance for Playing NCRPG.
 
-To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin. The **📋 Copy scenario** button next to each scenario copies the whole text (from “I would like to …” to the end of the system directives) in one click.
+To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin. Two buttons next to each scenario copy the whole text in one click. **Choose the version that fits how you paste:**
+
+- **📋 Copy full version:** all the rules. Paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file. The AI may then miss some of the rules, and you may reach the limit of a free plan sooner.
+- **📋 Copy light version:** only the main rules, under 10,000 characters. Use this one if you cannot use Ctrl + Shift + V, for example on a phone. A normal paste (Ctrl + V) works.
+
+**Scenarios:**
 
 * [**School Festival**](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival.html)
    * At a small high school, your class has five weeks to put on a 30-minute play based on a folk tale or a classic story. With little stage time, a small budget, classmates who rarely agree, and rumors of trouble with another school, how will the festival turn out?

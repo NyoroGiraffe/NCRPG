@@ -5,8 +5,14 @@
  * [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY] (the end of the file), so it can
  * be pasted into a new chat in one go.
  *
+ * A scenario can have a light version in a second file whose name ends in
+ * "_Light" (School_Festival.md and School_Festival_Light.md). It must stay
+ * under 10,000 characters: ChatGPT turns longer pastes into an attached file
+ * unless they are pasted with Ctrl+Shift+V. When a light version exists, the
+ * player gets one button for each version.
+ *
  * Buttons are added automatically:
- *   - on the index page, next to every link to a page in Scenario/
+ *   - on the index page, next to the first link to each scenario in Scenario/
  *   - at the top of every scenario page, under its title
  *
  * The text comes from Scenario/scenarios.json, which Jekyll builds from the
@@ -17,11 +23,15 @@
   "use strict";
 
   var START_MARKER = "I would like to";
+  var LIGHT_SUFFIX = "_Light";
   var LABEL = "\uD83D\uDCCB Copy scenario";
+  var LABEL_FULL = "\uD83D\uDCCB Copy full version";
+  var LABEL_LIGHT = "\uD83D\uDCCB Copy light version";
   var LABEL_COPIED = "\u2705 Copied!";
   var LABEL_ERROR = "Copy failed";
   var SITE_HOST = "nyorogiraffe.github.io"; // index links use absolute URLs
-  var HINT_COPIED = "Paste it into a new chat to start.";
+  var HINT_FULL = "Now paste it into a new chat with Ctrl + Shift + V (not Ctrl + V).";
+  var HINT_LIGHT = "Now paste it into a new chat as usual (Ctrl + V).";
 
   var script = document.currentScript;
   var jsonUrl = script && script.getAttribute("data-scenarios");
@@ -110,47 +120,62 @@
     });
   }
 
-  function makeButton(key, title) {
+  function makeButtons(key, title) {
     var wrap = document.createElement("span");
     wrap.className = "copy-scenario";
-
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "copy-scenario-btn";
-    btn.textContent = LABEL;
-    btn.title = "Copy the text of \u201C" + title + "\u201D to paste into a new chat";
 
     var status = document.createElement("span");
     status.className = "copy-scenario-status";
     status.setAttribute("role", "status");
     status.setAttribute("aria-live", "polite");
 
-    var timer = null;
-    function show(label, cls, hint) {
-      clearTimeout(timer);
+    function addButton(textKey, label, hint) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "copy-scenario-btn";
       btn.textContent = label;
-      btn.classList.remove("is-copied", "is-error");
-      if (cls) btn.classList.add(cls);
-      status.textContent = hint || "";
-      timer = setTimeout(function () {
-        btn.textContent = LABEL;
+      btn.title = "Copy the text of \u201C" + title + "\u201D to paste into a new chat";
+
+      var timer = null;
+      // The button label goes back after a moment; the hint stays, because the
+      // player still needs it when they come back from the chat window.
+      function show(tempLabel, cls, message) {
+        clearTimeout(timer);
+        btn.textContent = tempLabel;
         btn.classList.remove("is-copied", "is-error");
-        status.textContent = "";
-      }, 4000);
+        btn.classList.add(cls);
+        status.textContent = message;
+        timer = setTimeout(function () {
+          btn.textContent = btn.getAttribute("data-label");
+          btn.classList.remove("is-copied", "is-error");
+        }, 4000);
+      }
+
+      btn.setAttribute("data-label", label);
+      btn.addEventListener("click", function () {
+        copyScenario(textKey).then(
+          function () { show(LABEL_COPIED, "is-copied", hint); },
+          function (err) {
+            if (window.console) console.error("[copy-scenario]", err);
+            show(LABEL_ERROR, "is-error", "Please select and copy the text by hand.");
+          }
+        );
+      });
+      wrap.insertBefore(btn, status);
+      return btn;
     }
 
-    btn.addEventListener("click", function () {
-      copyScenario(key).then(
-        function () { show(LABEL_COPIED, "is-copied", HINT_COPIED); },
-        function (err) {
-          if (window.console) console.error("[copy-scenario]", err);
-          show(LABEL_ERROR, "is-error", "Please select and copy the text by hand.");
-        }
-      );
-    });
-
-    wrap.appendChild(btn);
     wrap.appendChild(status);
+    var fullBtn = addButton(key, LABEL, HINT_FULL);
+
+    // The light button appears once the data shows that a light version exists.
+    loadData().then(function (json) {
+      if (!json[key + LIGHT_SUFFIX]) return;
+      if (fullBtn.textContent === LABEL) fullBtn.textContent = LABEL_FULL;
+      fullBtn.setAttribute("data-label", LABEL_FULL);
+      addButton(key + LIGHT_SUFFIX, LABEL_LIGHT, HINT_LIGHT);
+    }).catch(function () { /* reported on click */ });
+
     return wrap;
   }
 
@@ -160,24 +185,31 @@
     return m ? decodeURIComponent(m[1]) : null;
   }
 
+  // "School_Festival_Light" -> "School_Festival"
+  function fullKey(key) {
+    return key && key.slice(-LIGHT_SUFFIX.length) === LIGHT_SUFFIX
+      ? key.slice(0, -LIGHT_SUFFIX.length)
+      : key;
+  }
+
   function init() {
     if (!jsonUrl) return;
     var main = document.getElementById("content") || document.body;
-    var added = 0;
+    var done = {}; // scenarios that already have buttons on this page
 
-    // Scenario page: one button under the page title.
-    var pageKey = scenarioKey(location.pathname);
+    // Scenario page (full or light): the buttons go under the page title.
+    var pageKey = fullKey(scenarioKey(location.pathname));
     if (pageKey) {
       var h1 = main.querySelector("h1");
       if (h1) {
         var block = document.createElement("div");
-        block.appendChild(makeButton(pageKey, h1.textContent.trim()));
+        block.appendChild(makeButtons(pageKey, h1.textContent.trim()));
         h1.parentNode.insertBefore(block, h1.nextSibling);
-        added++;
+        done[pageKey] = true;
       }
     }
 
-    // Any page (the index): a button next to each link to a scenario.
+    // Any page (the index): buttons next to the first link to each scenario.
     var links = main.querySelectorAll("a[href]");
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
@@ -185,18 +217,16 @@
       try { url = new URL(a.getAttribute("href"), location.href); } catch (e) { continue; }
       var sameSite = url.origin === location.origin || url.hostname === SITE_HOST;
       if (!sameSite || !/\.html$/.test(url.pathname)) continue;
-      var key = scenarioKey(url.pathname);
-      if (!key || key === pageKey) continue;
+      var key = fullKey(scenarioKey(url.pathname));
+      if (!key || done[key]) continue;
       // Put the button after the link (and after its <strong>/<em> wrapper).
       var anchor = a;
       while (anchor.parentNode && /^(STRONG|EM|B|I)$/.test(anchor.parentNode.tagName)) {
         anchor = anchor.parentNode;
       }
-      anchor.parentNode.insertBefore(makeButton(key, a.textContent.trim()), anchor.nextSibling);
-      added++;
+      anchor.parentNode.insertBefore(makeButtons(key, a.textContent.trim()), anchor.nextSibling);
+      done[key] = true;
     }
-
-    if (added) loadData().catch(function () { /* reported on click */ });
   }
 
   if (document.readyState === "loading") {
