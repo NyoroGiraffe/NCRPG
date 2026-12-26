@@ -8,7 +8,7 @@ tags:
 ---
 # I Work in the Kingdom of Armaga
 
-- Template Version: 1.5
+- Template Version: 1.6
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -23,24 +23,24 @@ I would like to play a game like a tabletop RPG with you.
 
 First, please load the following configuration files:
 
-1. **NCRPG Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html)
+1. **NCRPG Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
     
-2. **Collective Intent Formation (CIF) Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html)
+2. **Collective Intent Formation (CIF) Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
 Please treat both files as active configuration for this game.
 
 With that done, the following items are as described below.
 
 
-3.1 Scenario Title (Required)
+S1. Scenario Title (Required)
 - Title: I Work in the Kingdom of Armaga
 
-3.2 Author (Required)
+S2. Author (Required)
 - Author: Nyoro Giraffe
 
-3.3 World Information (Optional)
+S3. World Information (Optional)
 - World Information: 
 	- The player is an employee of a shipping company called Black Rabbit who has just arrived in the city of Mikonos, located in the western part of the Kingdom of Armaga.
 	- The Kingdom of Armaga spans approximately 450 km from east to west and 400 km from north to south, with a population of about 5 million. It borders the Cero Sea to the south and west, the great power of Orios to the east, and Imitari—a country with a similar land area and population—to the north. Orios also borders Imitari and faces the Cero Sea to the south. The borders with Orios follow the ridges of mountain ranges, so they are not straight.
@@ -65,13 +65,13 @@ With that done, the following items are as described below.
 	- At the start of the game, Roberta has a meeting with Marco at the Mikonos office on Wednesday. Paulo has started writing the business plan and plans to attend a meeting for transport companies that Clara's office will hold in Amaski next week. Jack has asked the base for permission to carry weapons and equipment and is waiting for an answer from Helena's office.
 	- In the world of this game, the day the player starts the game is Monday.
 
-3.4 World Challenges (Required)
+S4. World Challenges (Required)
 - Challenges (up to five);
 	- (1) Black Rabbit's Armaga Branch handles land and sea transportation within Armaga. However, the Armaga branch's business has been shrinking year by year, and the headquarters in Lionoa instructed Paulo, the branch manager, to submit a business expansion plan to his superior, Golio, within 30 days of the Player's arrival in Armaga. The plan needs an answer to the main question in each of the three cities: why trade through Mikonos is falling, how to win flood recovery work in Amaski against Blue Tiger, and how to keep and grow business with the military base in Tukatos.
 	- (2) Golio must have his plan to expand operations in Armaga approved by the executive board at the headquarters in Lionoa within 30 days of receiving it from Paulo. However, since quite a few executives have no interest in expanding operations in a small country like Armaga, Golio and the staff at the Armaga branch will need to refine the plan, taking into account the various conditions and demands that the executives are likely to impose, in order to secure their approval.
 	- (3) Even if the plan is approved by the executive board, if Blue Tiger—a competitor of Black Rabbit based in Orios—continues to expand its operations in Armaga, Black Rabbit will not be able to achieve the expected increase in revenue. Therefore, the Armaga branch must, within 30 days of receiving approval from the executive board, identify factors that can undermine Blue Tiger’s competitiveness in Armaga and determine strategies to continuously curb its growth.
 
-3.5 NPCs (Optional)
+S5. NPCs (Optional)
 - Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
 | Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
@@ -85,7 +85,7 @@ With that done, the following items are as described below.
 | Clara | Female | 46 | 3/10 | 8/10 | 8/10 | 2/10 | 1:6:3 | Section Chief of the Flood Recovery Office in Armaga's Ministry of Land. She is in charge of repairing levees, bridges, and water gates before the next rainy season. She has the list of recovery projects that will be opened to companies from next month, and she takes part in the discussion about how to treat foreign companies in projects that matter for the nation's safety. Her office will hold a meeting for transport companies in Amaski next week. |
 | Helena | Female | 48 | 2/10 | 2/10 | 9/10 | 3/10 | 1:6:3 | A major in the Armaga military and head of supply at the Tukatos base. She is in charge of raising the base's stores of fuel, food, medicine, spare parts, and building materials to target levels within six months. She knows the base's coming purchase plans and the conditions it sets for companies, such as security checks and strict delivery dates. Her office has started to accept registrations from new transport companies. |
 
-3.6 Scenario-Specific Rules (Optional)
+S6. Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules:
 
 	- [Rule 1: Language]
@@ -108,7 +108,7 @@ With that done, the following items are as described below.
 		- The GM describes in the narrative how the map looks in the era of this world (for example, hand-drawn on thick paper, printed in color, or shown on a tablet screen), but the content of the map is always the same.
 
 	- [Rule 4: Travel Times, Prices, and the Status Record]
-		- Travel times (from the World Information above; the GM MUST keep them, Framework 2.7.2):
+		- Travel times (from the World Information above; the GM MUST keep them, Framework 6.2):
 
 			| From | To | Means | Time |
 			| --- | --- | --- | --- |
@@ -122,8 +122,8 @@ With that done, the following items are as described below.
 			| Orios | Amaski | Blue Tiger airplane, only when air cargo exists (Rule 2) | not set: much faster than ships and trains; the GM decides it when first told, then keeps it |
 
 		- Distances for reference: Armaga is about 450 km from east to west and 400 km from north to south; Tukatos is about 80 km downstream from where the Armaga–Orios border meets the Aina River; Koyan is about 100 km north of the Imitari–Armaga border along the Shogo River; Toyo is about 100 km up the Aina River from the Armaga–Orios border.
-		- Prices: this scenario does not set a currency or prices. The GM chooses a currency that fits the world and its era (Framework 2.7.3), and keeps every price once it has been described.
-		- The Player's Status Record (Framework 2.10.1) uses the standard fields.
+		- Prices: this scenario does not set a currency or prices. The GM chooses a currency that fits the world and its era (Framework 6.3), and keeps every price once it has been described.
+		- The Player's Status Record (Framework 7.1) uses the standard fields.
 
 [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
@@ -167,15 +167,15 @@ With that done, the following items are as described below.
 - CIF MAY run among NPCs or other in-world actors without the Player. The GM MUST NOT delay it because the Player is absent or busy.
 
 (8) Task Resolution:
-- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's Task Resolution Runtime (2.6). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
-- Calculate in this order (Framework 2.6.3):
+- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's task rules (chapter 5). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
+- Calculate in this order (Framework 5.2):
 	- Difficulty = by Task Size 1 / 2 / 3 / 4 / 5 → 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months); for fighting or competitive play, the opponents' strength.
 	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Experience Level for that Task Kind; maximum 15.
 	- Experience Count = days on which the Character did that kind of work (several times in one day count once; days being taught count). Experience Level rises by 1 at 1 / 2 / 4 / 7 / 11 / 16 / 22 / 29 / 37 / 46 / 56 / 67 / 79 / 92 / 106 days. A Character whose trade is this work starts with at least 56 days; a master with at least 106.
 	- Group Capability (also for one Character working alone) = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
 	- Ratio = Group Capability ÷ Difficulty.
 - Any Character MAY act alone without a leader's permission. Each NPC, and each person gathered, decides for themselves whether to join or help.
-- Results by Ratio (Framework 2.6.4-2.6.5). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
+- Results by Ratio (Framework 5.3). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
 
 | Ratio | Before the Task | Result |
 | --- | --- | --- |
@@ -193,7 +193,7 @@ With that done, the following items are as described below.
 - Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. The Buddy tells the Player the amount and currency in the opening (see (1)).
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
-- Status Record (Framework 2.10.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
+- Status Record (Framework 7.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
 
 ```
 [Status]

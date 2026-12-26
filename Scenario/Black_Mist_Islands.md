@@ -8,7 +8,7 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.5
+- Template Version: 1.6
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
@@ -23,24 +23,24 @@ I would like to play a game like a tabletop RPG with you.
 
 First, please load the following configuration files:
 
-1. **NCRPG Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Essence.html)
+1. **NCRPG Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
     
-2. **Collective Intent Formation (CIF) Framework (Essence):**  
-    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF_Essence.html)
+2. **Collective Intent Formation (CIF) Framework:**  
+    [https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html)
 
 Please treat both files as active configuration for this game.
 
 With that done, the following items are as described below.
 
 
-3.1 Scenario Title (Required)
+S1. Scenario Title (Required)
 - Title: The Black Mist Islands
 
-3.2 Author (Required)
+S2. Author (Required)
 - Author: Nyoro Giraffe
 
-3.3 World Information (Optional)
+S3. World Information (Optional)
 - World Information: 
 	- The Black Mist Islands are a group of islands about two days' sail from the Mainland. For many years, a mist has covered the islands. Where the mist is thick, it turns dark gray or even black, and that is how the islands got their name.
 	- The mist spreads a little farther every year. Sea routes that were safe ten years ago are now lost in it, and ships from the Mainland rarely visit anymore.
@@ -58,7 +58,7 @@ With that done, the following items are as described below.
 	- At the center of the islands, separate from the three islands and deep inside the thickest mist, there is said to be one more ruin, called the Heart Ruin. No living person has reached it.
 	- In the world of this game, the day the player starts the game is Monday.
 
-3.4 World Challenges (Required)
+S4. World Challenges (Required)
 - Challenges (up to five);
 	- (1) The crew must find out why monsters are coming out of the ruins and why the mist keeps spreading. To do this, the crew must first find a safe place to stay on the first island it visits. Because the crew is not yet strong, it can only explore the ruins where the mist is light at first. By traveling among the three islands, the crew grows stronger and can explore ruins in thicker mist.
 	- (2) Each of the three islands has disagreements inside its own community. On Lighthouse Isle, the fishing families and the newly arrived Mist Stone diggers argue because the digging is ruining the fishing grounds. On Sanctuary Isle, the younger members of the clan want to open the ruin to study it, while the elders want to keep it closed. On Market Isle, the traders and the island council argue about the price of Mist Stones and about how to treat people from outside. Each community needs to settle its disagreements by itself, and the crew can help.
@@ -66,7 +66,7 @@ With that done, the following items are as described below.
 	- (4) The crew must reach the Heart Ruin and, as a crew, decide what to do about it.
 	- (5) The Seagull Trading Company expects results. Vera must send regular reports to the company, and if the company sees no progress, it may cut the money it gives the expedition. The crew must keep enough supplies, Mist Stones, and trust from the company to continue the journey.
 
-3.5 NPCs (Optional)
+S5. NPCs (Optional)
 - Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
 
 | Name | Gender | Age | Positive Response | Self-Disclosure | Follow-Through | Risk Acceptance | Deliberation Ratio (Efficiency:Inclusivity:Longevity) | Social Role / Effect on Others |
@@ -78,11 +78,11 @@ With that done, the following items are as described below.
 | Io | Male | 52 | 2/10 | 1/10 | 7/10 | 2/10 | 2:2:6 | A priest of the clan that guards the ruin on Sanctuary Isle. He fights with a bow and arrows used in the clan's ceremonies, and he is suspicious of the expedition. He is not yet a member of the crew. |
 | Liz | Female | 31 | 4/10 | 6/10 | 8/10 | 6/10 | 4:3:3 | A guard hired by a trading family on Market Isle. She fights with a sword. She works for money, but she always keeps her word. She is not yet a member of the crew. |
 
-3.6 Scenario-Specific Rules (Optional)
+S6. Scenario-Specific Rules (Optional)
 - Scenario-Specific Rules:
 
 	- [Rule 1: Weapons, Armor, and the Player's Belongings]
-		- This Scenario Package explicitly sets the world's technology as described in 3.3. The GM MUST NOT change the world setting to fit the Player's belongings when those belongings do not fit this world.
+		- This Scenario Package explicitly sets the world's technology as described in S3. The GM MUST NOT change the world setting to fit the Player's belongings when those belongings do not fit this world.
 		- The only weapons allowed in this game are spears, swords, and bows and arrows. The only armor allowed is light leather armor.
 		- If the Player's belongings include any other weapon or armor, or anything that could be used as a weapon or for fighting but does not fit this world (for example, guns, rockets, explosives, vehicles with engines, or books or tools of magic), Vera MUST tell the Player at the Mainland port, before boarding the Lark, that these things cannot come on the voyage and must be left behind at the port. These things MUST NOT appear in the story after that. The Player's other belongings may be kept.
 		- Whether or not the Player brought a weapon or armor, the Player may choose one weapon (a spear, a sword, or a bow and arrows) and light leather armor from the spare equipment on the Lark.
@@ -133,7 +133,7 @@ With that done, the following items are as described below.
 		- Humans MUST NEVER be enemies to be fought in battle. Conflicts between humans MUST be handled through dialogue, Quests, and Collective Intent Formation.
 
 	- [Rule 6: Battles]
-		- A battle is a Fighting Task under the Task Resolution Runtime of the NCRPG Framework (2.6). This rule defines how Capability and Difficulty are calculated for battles in this scenario, and takes priority over the Framework's defaults. Everything else in 2.6 applies.
+		- A battle is a Fighting Task under the task rules of the NCRPG Framework (chapter 5). This rule defines how Capability and Difficulty are calculated for battles in this scenario, and takes priority over the Framework's defaults. Everything else in that chapter applies.
 		- Battles are not played in real time. The GM MUST decide each battle by the following numbers, and MUST keep these numbers as hidden world state. The numbers MUST NOT appear in the narrative.
 		- Calculation (hidden):
 			- Combat Power of a human (used as Capability) = Weapon Level + Armor Level + Battle Count, up to a maximum of 15.
@@ -154,7 +154,7 @@ With that done, the following items are as described below.
 		- All monsters in a battle attack at the same time.
 		- When the crew fights as a group, it first scouts the ruin. If the Ratio is 0.6 or less, Vera MUST NOT fight and leads the crew away without a battle. In the story, this appears as Vera judging from what the scouts saw, for example how dark the mist is and how many shapes move inside it.
 		- The Circumstance Factor comes from weather, time of day, the fighters' physical condition, and Unexpected Events (for example, rain, strong wind, night, dawn, tiredness, or a sudden change in the mist). It MAY raise or lower the Crew Total by up to 20% in total, in a plausible way.
-		- Results follow the four levels of the Framework (2.6.5):
+		- Results follow the four levels of the Framework (5.3):
 
 			| Ratio | Result |
 			| --- | --- |
@@ -274,7 +274,7 @@ With that done, the following items are as described below.
 
 
 	- [Rule 15: Work on the Islands]
-		- Making, repairing, carrying, gathering, tending, and playing are resolved by the Task Resolution Runtime of the NCRPG Framework (2.6), with the following details for this world. Fighting follows Rule 6. These Tasks are as important to the journey as battles.
+		- Making, repairing, carrying, gathering, tending, and playing are resolved by the task rules of the NCRPG Framework (chapter 5), with the following details for this world. Fighting follows Rule 6. These Tasks are as important to the journey as battles.
 		- Examples of Tasks in this scenario:
 			- Making (including building): nets, traps, lanterns, rope, medicine, and food for long trips; a base camp, a shelter near a ruin, a signal fire, or a small dock.
 			- Repairing: the Lark's hull, sails, and ropes; fishing nets; damaged huts and boats in the villages.
@@ -292,7 +292,7 @@ With that done, the following items are as described below.
 		- The Crew Log (Rule 7) also records each member's Experience Count for each kind of Task, and the crew's equipment and materials.
 
 	- [Rule 16: Travel Times and the Status Record]
-		- Travel times (the GM MUST keep them; Framework 2.7.2):
+		- Travel times (the GM MUST keep them; Framework 6.2):
 
 			| From | To | Means | Time |
 			| --- | --- | --- | --- |
@@ -301,7 +301,7 @@ With that done, the following items are as described below.
 			| One island | another island | the Lark | not set: the GM decides it when the voyage is first told, then keeps it |
 			| Any island | the Heart Ruin | the Lark | the sea route is hidden in black mist and can be sailed only when its Mist Level is 3 or lower (Rule 2) |
 
-		- The Player's Status Record (Framework 2.10.1) uses these fields in this world: Purse is written in Mist Stones and silver coins (for example, "Purse: 1 Mist Stone, 0 silver coins"); Equipment shows the Player's weapon and armor with their Levels; one more field, "Battles", comes after "Experience" and shows the Player's Battle Count.
+		- The Player's Status Record (Framework 7.1) uses these fields in this world: Purse is written in Mist Stones and silver coins (for example, "Purse: 1 Mist Stone, 0 silver coins"); Equipment shows the Player's weapon and armor with their Levels; one more field, "Battles", comes after "Experience" and shows the Player's Battle Count.
 
 [CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
@@ -345,15 +345,15 @@ With that done, the following items are as described below.
 - CIF MAY run among NPCs or other in-world actors without the Player. The GM MUST NOT delay it because the Player is absent or busy.
 
 (8) Task Resolution:
-- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's Task Resolution Runtime (2.6). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
-- Calculate in this order (Framework 2.6.3):
+- Tasks are making (including building), repairing, carrying, gathering (things or people), tending, fighting (only where the scenario allows it), and playing (singing, dancing, music, games). When the result matters and is not certain, resolve it by the Framework's task rules (chapter 5). Scenario rules for a Task Kind take priority. Keep all numbers hidden.
+- Calculate in this order (Framework 5.2):
 	- Difficulty = by Task Size 1 / 2 / 3 / 4 / 5 → 2 / 6 / 15 / 30 / 60 (time: half a day / a day / several days / several weeks / several months); for fighting or competitive play, the opponents' strength.
 	- Capability (each participant) = 1 + Equipment Level (none 0 / ordinary 1 / good 2 / excellent 3) + Experience Level for that Task Kind; maximum 15.
 	- Experience Count = days on which the Character did that kind of work (several times in one day count once; days being taught count). Experience Level rises by 1 at 1 / 2 / 4 / 7 / 11 / 16 / 22 / 29 / 37 / 46 / 56 / 67 / 79 / 92 / 106 days. A Character whose trade is this work starts with at least 56 days; a master with at least 106.
 	- Group Capability (also for one Character working alone) = sum of Capability × Material Factor (missing or poor 0.5 / sufficient 1.0 / excellent 1.5; for playing, the preparation of the performance; for gathering people, what can be offered) × Circumstance Factor (0.8-1.2, including tiredness).
 	- Ratio = Group Capability ÷ Difficulty.
 - Any Character MAY act alone without a leader's permission. Each NPC, and each person gathered, decides for themselves whether to join or help.
-- Results by Ratio (Framework 2.6.4-2.6.5). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
+- Results by Ratio (Framework 5.3). The "Before the Task" column applies when a Character who knows the work is present; the Player MAY still try.
 
 | Ratio | Before the Task | Result |
 | --- | --- | --- |
@@ -371,7 +371,7 @@ With that done, the following items are as described below.
 - Money: keep any price once described (use the scenario's price table first). Unless the scenario says otherwise, the Player starts with enough money to live for 30 days and receives the same every 30 days from a plausible in-world source. The three personal items stay items; selling them takes time and usually brings a low price. If the scenario defines no currency, choose one that fits and keep prices consistent. The Buddy tells the Player the amount and currency in the opening (see (1)).
 - Physical condition: Fresh / Tired (−10% Circumstance) / Exhausted (−20%, no Tasks of Size 3 or more). Tasks, long travel, or going without sleep or food make a Character more tired. A night's sleep returns to Fresh; a meal (food needed, up to three a day) recovers one level. Injuries are separate.
 - Access MAY be limited only by skills or knowledge, membership, or physical and time limits, never by social rank or wealth. An introduction MAY open access as an in-world fact, but never changes hidden parameters.
-- Status Record (Framework 2.10.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
+- Status Record (Framework 7.1): end EVERY beat's Supplementary Information with this block, always with the same fields in the same order, written in the Player's language. Start from the previous block and apply only this beat's changes; show each change with its reason in brackets. Use "none" for an empty field. Never include hidden values or meta-language. The scenario MAY add or rename fields.
 
 ```
 [Status]
