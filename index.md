@@ -31,7 +31,7 @@ To get started with **NCRPG**, open the chat-based generative AI “New Chat,”
    * At a small high school, your class has five weeks to put on a 30-minute play based on a folk tale or a classic story. With little stage time, a small budget, classmates who rarely agree, and rumors of trouble with another school, how will the festival turn out?
 
 - [**I Work in the Kingdom of Armaga**](https://nyorogiraffe.github.io/NCRPG/Scenario/Kingdom_of_Armaga.html)
-   - You have just been sent to the small Kingdom of Armaga by the shipping company you work for. A rival company is growing, a great power threatens the border, and floods keep hitting the capital. Can your team's business plan win approval from headquarters within the deadline?
+   - You have just been sent to the small Kingdom of Armaga by the shipping company you work for. A rival company is growing, a great power threatens the border, and floods keep hitting the capital. Can your team turn what it learns in three cities into one convincing business plan within 30 days?
 
 * [**The Black Mist Islands**](https://nyorogiraffe.github.io/NCRPG/Scenario/Black_Mist_Islands.html)
    * Join an expedition crew sailing to islands hidden in a black mist, where monsters come out of ancient ruins. The thicker the mist, the stronger the monsters, and the mist seems tied to the quarrels among the islanders. Who built the ruins, and why? The answer depends on your journey.

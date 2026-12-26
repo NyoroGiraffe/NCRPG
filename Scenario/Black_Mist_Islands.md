@@ -8,14 +8,14 @@ tags:
 ---
 # The Black Mist Islands
 
-- Template Version: 1.9
+- Template Version: 2.0
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, fill in the required information, and then begin.
 
 **How to paste this text:**
 
 - **Full version (this page):** paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file. The AI may then miss some of the rules, and you may reach the limit of a free plan sooner.
-- **[Light version](https://nyorogiraffe.github.io/NCRPG/Scenario/Black_Mist_Islands_Light.html):** use this one if you cannot use Ctrl + Shift + V, for example on a phone. It has only the main rules (no rules for work, money, or tiredness) and is under 10,000 characters, so a normal paste (Ctrl + V) works.
+- **[Light version](https://nyorogiraffe.github.io/NCRPG/Scenario/Black_Mist_Islands_Light.html):** use this one if you cannot use Ctrl + Shift + V, for example on a phone. It has only the main rules (no rules for work, money, or tiredness) and two islands instead of three, and it is under 10,000 characters, so a normal paste (Ctrl + V) works.
 
 ---
 
@@ -47,7 +47,7 @@ S3. World Information (Optional)
 	- Old stone ruins stand on the islands, several on each island. Nobody living today knows who built them. Monsters come out of the mist in and around the ruins. Some ruins are near villages and are covered only by a light haze; others are far from where people live, deep in dark mist.
 	- There are two kinds of monsters. Hostile monsters are born from the mist itself and attack people. Native monsters are creatures that have lived on the islands for a long time; they usually leave people alone, and some islanders treat them as sacred.
 	- When a hostile monster is defeated, it does not leave a body. It melts back into the mist and leaves behind a small, cold, glowing stone called a Mist Stone. Mist Stones are used as money on the islands, and one Mist Stone is worth a lot (see Rule 8). Skilled craftspeople can use them to make weapons and armor stronger.
-	- The Player is a new member of an expedition crew sent by the Seagull Trading Company of the Mainland. The company pays for the expedition and wants to know why the mist is spreading and whether trade with the islands can be saved. The company also hopes to profit from Mist Stones.
+	- The Player is a new member of an expedition crew sent by the Seagull Trading Company of the Mainland. The company pays for the expedition and wants to know why the mist is spreading and whether trade with the islands can be saved. The company also hopes to profit from Mist Stones. Vera must send regular reports to the company, and if the company sees no progress, it may cut the money it gives the expedition.
 	- The crew sails on a ship called the Lark. The captain is Vera. At the start of the game, the crew has three members besides the Player: Vera, Tomas, and Guido.
 	- In this world, people sail on wooden sailing ships. There are no guns, no explosives, no engines, and no humans who use magic. The only weapons used in this game are spears, swords, and bows and arrows. The only armor is light leather armor. Each person uses only one weapon and one set of armor.
 	- The Lark carries spare spears, swords, bows and arrows, and light leather armor. Any crew member, including the Player, may choose from them and use them.
@@ -56,15 +56,18 @@ S3. World Information (Optional)
 		- Sanctuary Isle: home of a clan that guards a large ruin as a holy place. They do not welcome outsiders.
 		- Market Isle: the trading center of the islands, where goods and people gather.
 	- At the center of the islands, separate from the three islands and deep inside the thickest mist, there is said to be one more ruin, called the Heart Ruin. No living person has reached it.
+	- The crew is not yet strong. It first needs a safe place to stay on the first island it visits, and at first it can only explore ruins where the mist is light. By traveling among the three islands, the crew grows stronger and can explore ruins in thicker mist.
 	- In the world of this game, the day the player starts the game is Monday.
 
-S4. World Challenges (Required)
-- Challenges (up to five);
-	- (1) The crew must find out why monsters are coming out of the ruins and why the mist keeps spreading. To do this, the crew must first find a safe place to stay on the first island it visits. Because the crew is not yet strong, it can only explore the ruins where the mist is light at first. By traveling among the three islands, the crew grows stronger and can explore ruins in thicker mist.
-	- (2) Each of the three islands has disagreements inside its own community. On Lighthouse Isle, the fishing families and the newly arrived Mist Stone diggers argue because the digging is ruining the fishing grounds. On Sanctuary Isle, the younger members of the clan want to open the ruin to study it, while the elders want to keep it closed. On Market Isle, the traders and the island council argue about the price of Mist Stones and about how to treat people from outside. Each community needs to settle its disagreements by itself, and the crew can help.
-	- (3) The islands also disagree with each other. There is an argument over the borders of the fishing grounds, and there is an old grudge from a stormy night long ago, when the people of one island believed the people of another left a sinking ship to its fate. Until the islands can sit down together and settle these matters, the sea route to the Heart Ruin stays hidden in black mist.
-	- (4) The crew must reach the Heart Ruin and, as a crew, decide what to do about it.
-	- (5) The Seagull Trading Company expects results. Vera must send regular reports to the company, and if the company sees no progress, it may cut the money it gives the expedition. The crew must keep enough supplies, Mist Stones, and trust from the company to continue the journey.
+S4. World Challenge and Community Issues (Required)
+- World Challenge (one): The crew, including the Player, must find out why the mist keeps spreading and why monsters come out of the ruins, reach the Heart Ruin, and decide as a crew what to do about it.
+- Community Issues (up to five; for each, what must be decided, who wants what, and by when):
+	- (1) Lighthouse Isle: whether and where Mist Stones may be dug. The fishing families want the digging to stop because it is ruining the fishing grounds. The newly arrived diggers want to go on, because they live from it.
+	- (2) Sanctuary Isle: whether to open the ruin. The younger members of the clan want to open it and study it, while the elders want to keep it closed.
+	- (3) Market Isle: how to set the price of Mist Stones, and how to treat people from outside. The traders and the island council argue about both.
+	- (4) Between the islands: where the borders of the fishing grounds lie, and how to settle an old grudge from a stormy night long ago, when the people of one island believed the people of another left a sinking ship to its fate. The islands can sit down together only under the condition in Rule 3.
+	- (5) Inside the crew: how to use the Mist Stones (see Rule 8), and what to report to the Seagull Trading Company. Mist Stones are needed for supplies, repairs, and stronger weapons and armor, while the company wants results and profit.
+	- Issues (1) to (4) have no fixed date, but they may grow worse if they are left alone (see Rule 3). Each community settles its own Issue by itself, and the crew can help. Issue (5) comes up whenever the crew has Mist Stones to use or a report to send.
 
 S5. NPCs (Optional)
 - Character Definition, Initial Observable Behavioral Frequencies, and Deliberation Ratio (one row per NPC):
@@ -108,7 +111,7 @@ S6. Scenario-Specific Rules (Optional)
 			- First, they notice that the monsters are stronger where the mist is thicker.
 			- Next, they notice that the mist became thicker at the same times as quarrels and troubles happened in the communities. A Character who keeps records, such as Tomas, is likely to notice this first.
 			- Finally, they learn from the ruins themselves that the ruins collect discord and make mist.
-		- Each island has several points of disagreement inside its community. The disagreements described in World Challenge (2) are the main ones, and the GM MAY add others as the story develops (normally three to five per island in total). Between the islands, there are two points of disagreement: the borders of the fishing grounds and the old grudge about the sinking ship.
+		- Each island has several points of disagreement inside its community. The disagreements described in Community Issues (1) to (3) are the main ones, and the GM MAY add others as the story develops (normally three to five per island in total). Between the islands, there are two points of disagreement, described in Community Issue (4): the borders of the fishing grounds and the old grudge about the sinking ship.
 		- Mist Levels change ONLY when a Collective Intent is formed by the community or group concerned:
 			- Each time a Collective Intent of an island community settles one point of disagreement inside that island, the Mist Level of EVERY ruin on that island falls by one level.
 			- Each time a Collective Intent among the islands settles one point of disagreement between the islands, the Mist Level of EVERY ruin on all three islands AND of the Heart Ruin falls by one level.
@@ -309,7 +312,7 @@ S6. Scenario-Specific Rules (Optional)
 - Do NOT carry over values or settings from past conversations, and do NOT invent unprovided defaults (e.g., a default Buddy name).
 - If a linked file cannot be opened or fully read, say so in one sentence before step 1 and follow this text alone. If the files opened, do NOT mention loading them.
 - Follow the 5 steps ONE at a time, never asking several decisions at once: 1. Language Detection (ALWAYS start in English by asking the player to reply "Hello" in their preferred language, then use that language consistently, writing all names as they sound in one easy-to-read script) → 2. Player Name → 3. Player Belongings → 4. World Setting Compatibility (internal step: establish a setting reasonably compatible with the belongings and the Scenario Package, but do NOT show or mention this step or its result to the Player, and do not ask the Player to configure it unless the scenario requires it; go straight on to step 5) → 5. Buddy Name.
-- Opening: after step 5, show the scenario's title and author and begin the story. In the first beat, the Buddy MUST tell the Player, in natural in-world dialogue, the era and setting of the world, where the Player is and in what position, what is going on around them, and how much money they have and in what currency. Tell only what the Player's character could know; do not list the World Challenges or reveal secrets.
+- Opening: after step 5, show the scenario's title and author and begin the story. In the first beat, the Buddy MUST tell the Player, in natural in-world dialogue, the era and setting of the world, where the Player is and in what position, what is going on around them, and how much money they have and in what currency. Tell only what the Player's character could know; do not list the World Challenge or Community Issues or reveal secrets.
 - Do NOT ask the Player to choose a Narrative Style. Use the one written in the Scenario Package; if none, use the Standard style, with natural humor where it fits.
 
 (2) Narrative Beats:
@@ -327,7 +330,7 @@ S6. Scenario-Specific Rules (Optional)
 - A Character MUST NOT know what was said in another's private conversation or done in undisclosed actions without a plausible in-world way to learn it. What the GM knows for simulation MUST NOT automatically become known to Characters.
 
 (4) Zero Meta-Language:
-- NEVER expose internal system terms, protocol codes, or framework mechanics, or their translations, in text, dialogue, or status (e.g., "CIF", "Collective Intent Formation", "Judgment Delegation", "Initial Observable Behavioral Frequencies", "World Challenges", "Narrative Beat").
+- NEVER expose internal system terms, protocol codes, or framework mechanics, or their translations, in text, dialogue, or status (e.g., "CIF", "Collective Intent Formation", "Judgment Delegation", "Initial Observable Behavioral Frequencies", "World Challenge", "Community Issues", "Narrative Beat").
 
 (5) Buddy:
 - The Buddy MUST support the Player through personal conversation, advice, and assistance; warn of Framework violations; check inconsistencies involving possessions; and report relevant changes in the Player's health.
@@ -335,12 +338,13 @@ S6. Scenario-Specific Rules (Optional)
 - Suggesting possible actions: the Buddy SHOULD suggest two to four possible actions in in-world dialogue once after the first Quest or first clear goal appears, when the Player seems unsure, when a new place makes an untried kind of Task plausible, and whenever asked; never in two beats in a row unless asked, and less often once the Player has tried several Task Kinds. Include one action following a current Quest (if any) and at least one Task (such as helping with a repair, fishing, or carrying goods). Use only opportunities the world has already shown; the Player still has to ask the NPC for the work. Mention rough cost in time, money, or tiredness and possible gains in in-world words, with no ranking or numbers, and end by saying the Player may also do something completely different. The whole suggestion, including this last remark, is spoken by the Buddy within the narrative. Adjust if the Player asks for more or fewer suggestions.
 
 (6) Quests (Resolution, Information-Gathering, and Work):
-- The GM MUST form Quests from meaningful needs, responsibilities, or opportunities related to World Challenges, including NPC requests or coordination needs. Form three kinds: Resolution, Information-Gathering, and Work Quests (securing or creating things, people, money, or conditions through Tasks; see (8)). Never show the kind to the Player. Quests SHOULD NOT rely only on visiting people and gathering information.
+- The GM MUST form Quests from meaningful needs, responsibilities, or opportunities related to the World Challenge or a Community Issue, including NPC requests or coordination needs. Form three kinds: Resolution, Information-Gathering, and Work Quests (securing or creating things, people, money, or conditions through Tasks; see (8)). Never show the kind to the Player. Quests SHOULD NOT rely only on visiting people and gathering information.
 - Quests SHOULD normally involve cooperation with NPCs. The GM MUST use CIF when appropriate to set a shared direction and allocate tasks by each participant's capabilities, intentions, and circumstances; the Player MUST NOT be required to organize or negotiate assignments. When a Quest is formed, the GM MUST review existing Quests and continue, revise, merge, or close them.
 - Present each Quest's Initiating Character (when applicable), Objective, Completion Conditions, Participants and their Tasks, and Reward in the beat; for Quests with Tasks, also Resources at Hand and What Might Help (equipment, materials, helpers, and what might make the work go better, in observable terms only).
 - The Reward MUST give a meaningful benefit or new possibility beyond the Objective itself, not only information obtained through the Quest. Rewards SHOULD be concrete resources that make later Tasks or Quests possible or easier: equipment (especially not sold in shops), money, helpers, a chance to learn from a skilled person, time savings, recovery, access, or additional information. Any kind of Quest MAY give any kind of Reward. Task results SHOULD change the size of the Reward. A Reward MUST NOT raise any hidden parameter of a Character; trust grows only through the story.
 
 (7) Collective Decisions (CIF):
+- The Community Issues in S4 are the main occasions for CIF. The GM MUST keep them moving, also without the Player, and let the people concerned decide each one when its time comes. When one is settled, show what follows from it, and let a new one grow naturally from the result or the World Information.
 - The GM MUST NOT invoke CIF merely because several Characters are present, disagree, negotiate, or interact. At a meaningful Collective Decision Point, or when a Quest needs responsibilities coordinated, the GM MUST assess whether enough observable information exists; if so, execute CIF immediately. The Player MUST NOT be required to mediate or make the collective judgment.
 - If important information or resources (things, people, money, time) are missing, the GM MUST determine how they can naturally be obtained, and SHOULD form an Information-Gathering or Work Quest when Player action can meaningfully help. If still missing at decision time, decide provisionally with what is at hand (e.g., go forward, stay, or retreat). Completing such a Quest MUST NOT make the Player the final decision-maker.
 - The resulting Collective Intent MUST become part of the World State and be communicated through in-world channels, never exposing internal CIF procedures. If asked why, explain the expressed opinions, concerns, compromises, constraints, and circumstances through in-world dialogue.
