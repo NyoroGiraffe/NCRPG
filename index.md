@@ -25,6 +25,8 @@ To get started with **NCRPG**, open the chat-based generative AI “New Chat,”
 - **📋 Copy full version:** all the rules. Paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file. The AI may then miss some of the rules, and you may reach the limit of a free plan sooner.
 - **📋 Copy light version:** only the main rules (no rules for work, money, or tiredness), under 10,000 characters. Use this one if you cannot use Ctrl + Shift + V, for example on a phone. A normal paste (Ctrl + V) works.
 
+**To continue a story later (full version):** ask the GM for a memo of your story. It comes in one box with a copy button. Open a new chat, paste the scenario text, and paste the memo below it.
+
 **Scenarios:**
 
 * [**School Festival**](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival.html)
