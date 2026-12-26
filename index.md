@@ -23,7 +23,7 @@ Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative C
 To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin. Two buttons next to each scenario copy the whole text in one click. **Choose the version that fits how you paste:**
 
 - **📋 Copy full version:** all the rules. Paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file. The AI may then miss some of the rules, and you may reach the limit of a free plan sooner.
-- **📋 Copy light version:** only the main rules, under 10,000 characters. Use this one if you cannot use Ctrl + Shift + V, for example on a phone. A normal paste (Ctrl + V) works.
+- **📋 Copy light version:** only the main rules (no rules for work, money, or tiredness), under 10,000 characters. Use this one if you cannot use Ctrl + Shift + V, for example on a phone. A normal paste (Ctrl + V) works.
 
 **Scenarios:**
 

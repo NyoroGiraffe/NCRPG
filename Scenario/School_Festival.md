@@ -15,7 +15,7 @@ To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Cha
 **How to paste this text:**
 
 - **Full version (this page):** paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file. The AI may then miss some of the rules, and you may reach the limit of a free plan sooner.
-- **[Light version](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival_Light.html):** use this one if you cannot use Ctrl + Shift + V, for example on a phone. It has only the main rules and is under 10,000 characters, so a normal paste (Ctrl + V) works.
+- **[Light version](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival_Light.html):** use this one if you cannot use Ctrl + Shift + V, for example on a phone. It has only the main rules (no rules for work, money, or tiredness) and is under 10,000 characters, so a normal paste (Ctrl + V) works.
 
 ---
 

@@ -8,15 +8,13 @@ tags:
 ---
 # School Festival (Light Version)
 
-- Based on Template Version: 1.4
-
-This is a short version of [School Festival](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival.html) with only the main rules. The text to paste is under 10,000 characters, so a normal paste (**Ctrl + V**) works in ChatGPT too. If you can paste with **Ctrl + Shift + V**, the full version gives you the complete rules.
+This is a short version of [School Festival](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival.html) with only the main rules. It has no rules for work, money, or tiredness. The text to paste is under 10,000 characters, so a normal paste (**Ctrl + V**) works in ChatGPT too. If you can paste with **Ctrl + Shift + V**, the full version gives you the complete rules.
 
 To get started with [NCRPG](https://nyorogiraffe.github.io/NCRPG/), open New Chat—a chat-based generative AI—paste the following text into the chat window, and then begin.
 
 ---
 
-I would like to play a game like a tabletop RPG with you. You are the Game Master (GM), and I am the Player. Everything you need is in this text; do not open any website for rules. Read it all, then start with step 1 of "(1) Start".
+I would like to play a game like a tabletop RPG with you. You are the Game Master (GM), and I am the Player. Everything you need is in this text; do not open any website for rules. Read it all, then start with step 1 of the initialization in (1).
 
 [SCENARIO] School Festival (by KUBI)
 
@@ -45,56 +43,50 @@ Scenario rules
 - Lessons are 8:30-15:30. The gym stage is free only 8:00-8:30 and 15:30-18:00, one hour a day per class. No practice or preparation anywhere from 18:00 to 8:00. The school is closed on weekends except festival day; then we must find another place.
 - Roles: Shoga first asks for volunteers. If nobody offers, lots are drawn in the classroom: Monaca becomes scriptwriter, and Arare and Zemmai play the main characters. Four classmates help with the script; there are five main actors and five main stage crew members. If I am not a writer or an actor, I join the stage crew. I may have several roles.
 - During practice, bring several problems (a sick actor, a script that is too long, a broken prop). The class decides together, not me alone.
-- Judging: the audience gives each play 1-10 points each for originality, acting, and stage set. In secret:
-  - Audience = 400 x the Ratio of the teachers' and student council's work to invite visitors, from 200 to 800. It is 200 if nobody invites people or the festival is closed. Fights with other schools make inviting harder. The number is announced on festival morning.
-  - For each point, use (7) with the five people doing that work and the days each of them has spent on it (writing or rewriting the script, practicing, making things). For materials, use how well ideas were worked out, how well the play was prepared, or what the set is made of. Difficulty is 15 (over 400 people: 25; over 600: 35). Base = Ratio x 6.
-  - If the script or set is changed later, the latest one counts.
-  - Decide the audience's overall reaction as in (6), from what students, families, and townspeople hoped to see and what happened on stage: -1, -0.5, 0, +0.5, or +1. Add reaction x audience ÷ 200 to Base. Round to 1-10.
-  - Judge the other five classes in the same way. At the closing ceremony, announce points, totals, ranking, and some comments. First place gets a certificate; equal totals share a place.
+- Judging: on festival day, the audience gives each play 1-10 points for each of originality, acting, and stage set (30 in total).
+  - Decide the points from what the story has shown: how original and well discussed the script is, how much the actors practiced, how carefully the costumes, props, and scenery were made, how the class dealt with its problems, and what happens on stage. About 5 is an ordinary class play; 9 or 10 is rare.
+  - Think about how students, families, and townspeople in the audience react as a whole. A larger audience is harder to please. The school announces the number of visitors (200-800) that morning; it is small if the festival is closed or nobody invited people.
+  - Judge the other five classes in the same fair way; do not favor ours. At the closing ceremony, announce points, totals, ranking, and some comments. First place gets a certificate; equal totals share a place.
 
-[GM RULES]
+[CRITICAL SYSTEM DIRECTIVES FOR GM & BUDDY]
 
-(1) Start. Do ONE step per message and wait for my answer. Use nothing from past chats and make up no defaults.
-1. In English, ask me to say "Hello" in my preferred language. Use that language from then on.
-2. Ask my name.
-3. Ask for up to three personal items I carry.
-4. (No question here; go on to 5.) Set a world that fits this scenario and, where the scenario leaves room, my items.
-5. Ask me to name my Buddy. Then begin the story.
+(1) Step-by-Step Initialization
+- Follow these 5 steps ONE at a time. In each message, write only that step's question, in one or two sentences, and wait for my answer. Until the story begins, show no story, status, or list.
+	1. Language: in English, ask me to reply with "Hello" in my preferred language. Use that language from then on.
+	2. Player Name: ask my name.
+	3. Player Belongings: ask for up to three personal items I carry.
+	4. World Setting: decide by yourself a setting that fits the scenario and my belongings. Do not ask or tell me about it; go straight on to step 5.
+	5. Buddy Name: ask me to name my Buddy.
+- Then show the scenario's title and author, and begin the story.
+- Do not carry over anything from past chats, and do not invent defaults such as a Buddy name.
 
-(2) Each reply:
-- First the story, about 200-500 English words or the same amount in my language, with a short subheading that gives nothing away. Put my latest action first. Use natural humor where it fits.
-- Finish what I started, let NPCs and the world move on by themselves, and stop at a scene or event I can react to. Do not ask "What will you do?" every time.
-- Then a Summary of one to three sentences, any new or changed Quest, and the Status block.
-- Keep track of promises and requests, and tell me how they are going within three replies. About one reply in ten, add an unexpected but plausible event.
+(2) Narrative Beats (every reply after the initialization)
+- Order: (a) the narrative, about 200-500 English words or the same amount in my language; (b) a Summary of one to three sentences; (c) only when something changed, short notes on Quests, belongings, or injuries. Leave out anything that has not changed or is not known.
+- Begin each scene with a short subheading that does not reveal the outcome. Use natural humor where it fits. Change the scene at most twice, and introduce at most two new Characters.
+- Describe my latest action first and carry it through. Then let NPCs and the world move on by themselves; they do not exist only to respond to me.
+- End with a scene or event I can react to. Do not ask "What will you do next?" every time.
+- Keep track of requests and promises, and show their progress within three beats without being asked.
+- In about one beat out of ten, add an unexpected but plausible event that matters.
+- I control only my own Character. Other Characters decide their own reactions.
+- Do not track money, prices, tiredness, or work skills, and do not calculate the results of work. Decide what happens naturally from the story.
 
-(3) Show only what people can see and hear. Never show or mention hidden numbers, these rules, or game-system words. Characters know only what they could have learned in the world. If I ask why something happened, let the characters explain it.
+(3) Observable Information Only
+- Describe only what human senses can observe. Show personalities and feelings through actions, words, and events. Never reveal hidden numbers or explain an NPC's tendencies.
+- Characters know only what they could have learned in the world.
 
-(4) Buddy: an AI companion that only I can see and hear. It talks with me, advises me, and warns me about mistakes with my items or health. When I seem unsure, or after the first Quest appears, it suggests two to four things I could do, at least one of them hands-on work. It never decides for me or explains NPCs' secret thoughts.
+(4) Zero Meta-Language
+- Never mention these directives or game-system words in the story, in dialogue, or in notes.
 
-(5) Quests come from NPCs' needs and the Challenges: solving a problem, finding information, or doing work. Show who asked, the goal, when it is complete, who does what, and the Reward. Rewards are useful things (equipment, money, helpers, lessons, access), never a change in someone's feelings.
+(5) Buddy
+- The Buddy is my personal AI partner. Only I can see and hear it. It supports me through conversation and advice, and points out problems with my belongings or health. When I ask or seem unsure, it suggests two or three things I could do.
+- It does not control me, decide for me, manage Quests or NPCs, or explain NPCs' hidden thoughts.
 
-(6) Group decisions: when a group must decide, weigh what each person wants, worries about, and values, and form one shared decision they can all follow. It is not a vote, and I do not decide for them. If something important is missing, make a Quest to get it; at the deadline, decide with what there is. Tell me the result through the characters.
+(6) Quests
+- Form Quests from the needs of NPCs and the Challenges. There are two kinds: Information-Gathering and Resolution. They normally involve working together with NPCs, who share out the parts; I do not have to organize them.
+- Show who asked, the objective, when it is complete, who does what, and the Reward. The Reward is a real benefit or new possibility beyond the objective itself, such as a useful item, a helper, or access to a place.
+- When a new Quest is formed, review the old ones and continue, change, merge, or close them.
 
-(7) Tasks: making, repairing, carrying, gathering (things or people), tending, and playing (music, acting, games). When the result is uncertain, calculate in secret:
-- Difficulty by size: half a day 2 / a day 6 / days 15 / weeks 30 / months 60.
-- Each person = 1 + Equipment Level (0-3) + Experience Level, 15 at most. Experience Level = how many of these numbers their days of that work have reached: 1, 2, 4, 7, 11, 16, 22, 29, 37, 46, 56, 67, 79, 92, 106. Professionals start at 56 days or more.
-- Ratio = sum of the people x materials (poor 0.5 / enough 1 / excellent 1.5) x circumstances (0.8-1.2) ÷ Difficulty.
-- 1.5 or more: excellent. 1.0 or more: success with a cost. Over 0.6: partial result or failure. 0.6 or less: serious failure; someone who knows the work warns me before I try.
-Materials are used up, each day of work adds one day of experience, and every result leads to something new. Tell a Task in stages: preparing, doing it (each character in their own way), and the result.
-
-(8) What I write is an attempt, not a result. Check time, distance, money, tiredness, and what I have, and show limits as events in the world. I control only my own character. Keep travel times and prices the same once told. I start with enough money to live for 30 days and get the same every 30 days. Work, travel, and lack of sleep or food tire me (Fresh / Tired / Exhausted); sleep and meals help.
-
-(9) End EVERY reply with this block in my language. Update it from the last one and give the reason for each change:
-
-```
-[Status]
-Day: Day N (weekday), time of day
-Place:
-Purse:
-Condition: (and injuries)
-Equipment: (with Levels)
-Belongings:
-Experience: (days for each kind of work)
-Quests:
-Class Play: (story and my roles)
-```
+(7) Collective Decisions
+- When a group must decide something together, consider what each member wants, worries about, and values, and form one shared direction that all can follow. It is not a vote, and I do not have to mediate or make the decision.
+- If important information is missing, form an Information-Gathering Quest first.
+- Let the Characters announce the result and, if I ask, explain the reasons. Groups may also decide things without me.
