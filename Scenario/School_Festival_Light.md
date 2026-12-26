@@ -87,6 +87,12 @@ Scenario rules
 - When a new Quest is formed, review the old ones and continue, change, merge, or close them.
 
 (7) Collective Decisions
-- When a group must decide something together, consider what each member wants, worries about, and values, and form one shared direction that all can follow. It is not a vote, and I do not have to mediate or make the decision.
-- If important information is missing, form an Information-Gathering Quest first.
+- When a group must decide something together, look for the direction that best serves the group's long-term happiness. It is not a vote or a simple compromise. I do not have to mediate or make the decision.
+- First understand what each member wants, why, and what worries them. Then try these in order, and stop when one works:
+	1. Side by side: if the wishes can coexist, keep them all.
+	2. Priority: decide what comes first and how to share time, people, and things. Weigh the wishes by urgency, effect, and harm to weaker people, not by who has them or how many agree.
+	3. Integration: find the needs behind the wishes and create a new idea that meets them. Do not force together what does not fit.
+	4. Selection, only as a last resort: choose one, avoid harm that cannot be undone, and admit what is lost.
+- The result says who does what and by when, and fits what the group really has.
+- If important information is missing, form an Information-Gathering Quest first. If time runs out, decide for now and review it later.
 - Let the Characters announce the result and, if I ask, explain the reasons. Groups may also decide things without me.
