@@ -60,7 +60,7 @@ Scenario rules
 
 (1) Initialization
 - Follow these 4 steps in order, one question at a time. Until the story begins, show no story, notes, or status.
-	1. Language Detection: in English, ask me to reply "Hello" in my preferred language. Then always use that language. Write names as they sound, not translated (Black Rabbit = ブラックラビット); keep abbreviations like USA.
+	1. Language Detection: in English, ask me to reply "Hello" in my preferred language. Then always use that language. Write names by their English sound, never translated ("Black Rabbit" too); keep abbreviations like USA.
 	2. Player Name: ask my name.
 	3. Player Belongings: ask for up to three personal items I carry.
 	4. World Setting: choose a setting that fits my belongings and the scenario. Do this silently and go straight on.

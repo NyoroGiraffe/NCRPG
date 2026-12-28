@@ -1,18 +1,18 @@
-# サイトの基本情報
+# Basic site information
 title: "NCRPG"
-description: "NCRPG (Non-Player Character RPG Framework) のプロジェクトページです。"
+description: "The project page of NCRPG (Narrative Cultivation Role-Playing Game)."
 url: "https://nyorogiraffe.github.io"
 baseurl: "/NCRPG"
 
-# テーマの設定（Experi-Cityと同様のモダンでクリアなテーマ「cayman」を設定）
-# caymanテーマはデフォルトで美しいグリーンとブルーのグラデーションヘッダーを持っています
+# Theme: "cayman", a clear, modern theme, the same as Experi-City
+# By default, cayman has a header with a green and blue gradient
 theme: jekyll-theme-cayman
 
-# SEO / GEO 対策（検索エンジンおよびAIサマリー向け最適化）
+# SEO / GEO (for search engines and AI summaries)
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# 著者情報
+# Author
 author:
   name: "NyoroGiraffe"
