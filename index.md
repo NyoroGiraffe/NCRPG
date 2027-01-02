@@ -22,10 +22,10 @@ Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative C
 
 To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window as a “System Directive," and then begin. Two buttons next to each scenario copy the whole text in one click. **Choose the version that fits how you paste:**
 
-- **📋 Copy full version:** all the rules. Paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file. The AI may then miss some of the rules, and you may reach the limit of a free plan sooner.
-- **📋 Copy light version:** only the main rules (no rules for work, money, or tiredness), under 10,000 characters. Use this one if you cannot use Ctrl + Shift + V, for example on a phone. A normal paste (Ctrl + V) works.
+- **📋 Copy full version:** the whole scenario, in which the results of work depend on how your group has grown together. Paste it with **Ctrl + Shift + V** (on a Mac, try Cmd + Shift + V), not Ctrl + V. With Ctrl + V, ChatGPT turns a long text into an attached file, and the AI may then miss some of the rules.
+- **📋 Copy light version:** a simpler story without the rules for work, under 10,000 characters. A normal paste (Ctrl + V) works. Use this one if you cannot use Ctrl + Shift + V, for example on a phone, or if your chat reaches its limit after only a few replies, which happened to us on the free plan of ChatGPT.
 
-**To continue a story later (full version):** ask the GM for a memo of your story. It comes in one box with a copy button. Open a new chat, paste the scenario text, and paste the memo below it.
+**To continue a story later:** ask the GM for a memo of your story. It comes in one box with a copy button. Open a new chat, paste the scenario text, and paste the memo below it.
 
 **Scenarios:**
 
@@ -33,7 +33,7 @@ To get started with **NCRPG**, open the chat-based generative AI “New Chat,”
    * At a small high school, your class has five weeks to put on a 30-minute play based on a folk tale or a classic story. With little stage time, a small budget, classmates who rarely agree, and rumors of trouble with another school, how will the festival turn out?
 
 - [**I Work in the Kingdom of Armaga**](https://nyorogiraffe.github.io/NCRPG/Scenario/Kingdom_of_Armaga.html)
-   - You have just been sent to the small Kingdom of Armaga by the shipping company you work for. A rival company is growing, a great power threatens the border, and floods keep hitting the capital. Can your team turn what it learns in three cities into one convincing business plan within 30 days?
+   - You have just been sent to the small Kingdom of Armaga by the transport company you work for. A rival company is growing, a great power threatens the border, and floods keep hitting the capital. Can your team turn what it learns in three cities into one convincing business plan within 30 days, and win over the headquarters?
 
 * [**The Black Mist Islands**](https://nyorogiraffe.github.io/NCRPG/Scenario/Black_Mist_Islands.html)
    * Join an expedition crew sailing to islands hidden in a black mist, where monsters come out of ancient ruins. The thicker the mist, the stronger the monsters, and the mist seems tied to the quarrels among the islanders. Who built the ruins, and why? The answer depends on your journey.
