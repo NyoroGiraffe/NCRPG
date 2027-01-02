@@ -27,9 +27,9 @@ Rather than choosing from predetermined options, the story unfolds in real time 
 <a id="scenario"></a>
 # **Scenarios**
 
-Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative Cultivation Role-Playing Game)” framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)—a new initiative derived from my GitHub project to build a dataset based on the novel [***"Experi-City Hanasaka"***](https://nyorogiraffe.github.io/Experi-City/)—along with a Guidance for Playing NCRPG.
+Here, I am sharing **some game scenarios** based on the [**“NCRPG (Narrative Cultivation Role-Playing Game)” framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)—a new initiative derived from my GitHub project to build a dataset based on the novel [***"Experi-City Hanasaka"***](https://nyorogiraffe.github.io/Experi-City/)—along with a [**Guidance for Playing NCRPGs**](https://nyorogiraffe.github.io/NCRPG/#guidance).
 
-To get started with **NCRPG**, open the chat-based generative AI “New Chat,” paste the text from one of the following files into the chat window, and then begin.
+To get started with **NCRPG**, open a new chat in a generative AI such as Claude, Gemini, or ChatGPT, paste the text of one of the following scenarios as your first message, and send it. The [**official website**](https://nyorogiraffe.github.io/NCRPG/) has buttons that copy a full or a light version of each scenario in one click.
 
 - [**School Festival**](https://nyorogiraffe.github.io/NCRPG/Scenario/School_Festival.html)
 
@@ -60,7 +60,7 @@ Future versions of the NCRPG Framework may introduce:
 ---
 ## **NCRPG Scenario Package Template for Creators**
 
-To get started with NCRPG, copy [**this template**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Template.html), paste it into a text file, fill in the required information, open the chat-based AI generator “New Chat,” paste it into the chat window as a “System Directive," and then begin.
+To get started with NCRPG, copy [**this template**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG_Template.html), paste it into a text file, and fill in the required information. Then open a new chat in a generative AI, paste the text as your first message, and send it.
 
 ---
 <a id="related"></a>
@@ -74,7 +74,7 @@ To get started with NCRPG, copy [**this template**](https://nyorogiraffe.github.
 			- [**Collective Intent Formation**](https://nyorogiraffe.github.io/Experi-City/06_Actions/CIF.html) 
 			- [**Human–NPC Relationship Design**](https://nyorogiraffe.github.io/Experi-City/06_Actions/HNRD.html)
 			- [**Narrative Cultivation RPG Framework**](https://nyorogiraffe.github.io/Experi-City/06_Actions/NCRPG.html)
-	- [**Experimental Cities**](./03_WorldBuilding/ExperimentalCities.md)
+	- [**Experimental Cities**](https://nyorogiraffe.github.io/Experi-City/03_WorldBuilding/ExperimentalCities.html)
 	- [**Novel Overview**](https://nyorogiraffe.github.io/Experi-City/01_Story/Story_Overview.html)
 
 "Experi-City Hanasaka" is an independent fictional work by Nyoro Giraffe and is unrelated to other real-world brands or organizations using the name “Hanasaka.”
