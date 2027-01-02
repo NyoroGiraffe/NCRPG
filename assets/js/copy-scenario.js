@@ -2,7 +2,7 @@
  * "Copy scenario" buttons for NCRPG.
  *
  * Copies a scenario's text, from "I would like to ..." to the end of the
- * [CRITICAL SYSTEM DIRECTIVES FOR GM] (the end of the file), so it can
+ * [DIRECTIVES FOR THE GM] (the end of the file), so it can
  * be pasted into a new chat in one go.
  *
  * A scenario can have a light version in a second file whose name ends in
